@@ -1,0 +1,55 @@
+produto_id,nome,categoria_id,preco_custo,preco_tabela
+1,"Notebook 15,6 pol i5 8GB 256GB SSD",1,2380,3290
+2,Notebook 14 pol Ryzen 5 16GB 512GB SSD,1,3050,4190
+3,"Notebook 15,6 pol Celeron 4GB 128GB",1,1290,1790
+4,Desktop Compacto i3 8GB 240GB SSD,1,1650,2290
+5,"All in One 21,5 pol i5 8GB 256GB",1,2790,3790
+6,Monitor LED 19 pol HDMI,1,340,529
+7,Monitor LED 24 pol Full HD IPS,1,540,799
+8,Monitor Curvo 27 pol 75Hz,1,890,1289
+9,Tablet 10 pol 64GB Wi-Fi,1,560,849
+10,Estabilizador 1000VA,1,190,289
+11,Nobreak 1200VA Senoidal,1,740,1090
+12,Mouse sem fio 1600 DPI,2,17,39.9
+13,Mouse Gamer RGB 7200 DPI,2,46,89.9
+14,Teclado ABNT2 USB,2,24,49.9
+15,Teclado Mecânico Compacto,2,120,219
+16,Kit Teclado e Mouse sem fio,2,52,99.9
+17,Headset com Microfone USB,2,58,119
+18,Webcam Full HD 1080p,2,74,149
+19,Caixa de Som Bluetooth 20W,2,62,129
+20,Mousepad Grande 70x30,2,12,29.9
+21,Suporte para Notebook Dobrável,2,28,64.9
+22,Cadeira de Escritório Giratória,3,215,399
+23,Cadeira Ergonômica com Apoio Lombar,3,520,899
+24,Mesa para Computador 120cm,3,190,349
+25,Gaveteiro 3 Gavetas com Chave,3,140,259
+26,Luminária de Mesa LED,3,26,59.9
+27,Fragmentadora de Papel 10 Folhas,3,210,379
+28,Calculadora de Mesa 12 Dígitos,3,15,34.9
+29,Quadro Branco 90x60,3,68,129
+30,Papel Sulfite A4 500 fls (resma),4,17.5,28.9
+31,Caixa de Papel A4 com 10 resmas,4,168,259
+32,Caneta Esferográfica Azul (cx 50),4,22,44.9
+33,Caderno Universitário 200 fls,4,9.5,19.9
+34,Pasta Suspensa (pct 25),4,24,49.9
+35,Grampeador de Mesa 26/6,4,11,24.9
+36,Post-it 76x76 (bloco),4,4.8,11.9
+37,Toner Compatível Preto,4,62,129
+38,Cartucho de Tinta Preto,4,54,109
+39,Roteador Wi-Fi N 300Mbps,5,42,89.9
+40,Roteador Wi-Fi 6 AX1800,5,190,349
+41,Switch 8 Portas Gigabit,5,72,149
+42,Cabo de Rede Cat6 (caixa 305m),5,330,549
+43,Cabo HDMI 2m,5,11,29.9
+44,Cabo USB-C 1m,5,8.5,24.9
+45,Hub USB 4 Portas,5,19,44.9
+46,Adaptador Wi-Fi USB,5,14,34.9
+47,Filtro de Linha 6 Tomadas,5,17,39.9
+48,Pen Drive 32GB,6,14,34.9
+49,Pen Drive 128GB,6,32,69.9
+50,SSD 240GB SATA,6,108,189
+51,SSD 480GB SATA,6,175,299
+52,SSD NVMe 1TB,6,330,529
+53,HD Externo 1TB USB 3.0,6,215,359
+54,Cartão de Memória 64GB,6,24,54.9

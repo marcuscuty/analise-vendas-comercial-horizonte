@@ -1,0 +1,1451 @@
+﻿cliente_id;nome;tipo;cidade;estado;data_cadastro
+1;Gustavo Araújo Nunes;PF;São Paulo;SP;2025-02-07
+2;Otávio Fonseca Moura;PF;São Paulo;SP;2023-12-03
+3;Walter Teixeira Machado;PF;Brasília;DF;2022-06-27
+4;Isabela Vieira Almeida;PF;Goiânia;GO;2024-05-04
+5;Natália Nunes Vieira;PF;Salvador;BA;2022-09-24
+6;Vanessa Araújo Cardoso;PF;Rio de Janeiro;RJ;2023-12-18
+7;Letícia Ribeiro Oliveira;PF;Belo Horizonte;MG;2025-01-29
+8;Tatiane Cardoso Nunes;PF;Salvador;BA;2024-08-16
+9;Thiago Vieira Freitas;PF;Campinas;SP;2022-10-15
+10;Renata Monteiro Teixeira;PF;São Paulo;SP;2023-08-15
+11;Alexandre Rodrigues Teixeira;PF;Campinas;SP;2025-08-23
+12;Felipe Silva Almeida;PF;Belo Horizonte;MG;2024-01-02
+13;Dias Farmácia;PJ;Belo Horizonte;MG;2024-08-01
+14;Luciana Araújo Pereira;PF;Goiânia;GO;2023-06-27
+15;Leandro Costa Fonseca;PF;São Paulo;SP;2023-02-24
+16;Letícia Cardoso Moura;PF;Uberlândia;MG;2025-01-30
+17;Alexandre Azevedo Monteiro;PF;Belo Horizonte;MG;2025-09-05
+18;Santos Academia ME;PJ;São Paulo;SP;2025-08-02
+19;Thiago Fonseca Nascimento;PF;Belo Horizonte;MG;2022-11-27
+20;Vinícius Souza Costa;PF;Belo Horizonte;MG;2024-06-09
+21;Souza Mercado ME;PJ;Betim;MG;2024-07-03
+22;Diego Vieira Campos;PF;São Paulo;SP;2025-05-10
+23;Sônia Nunes Rodrigues;PF;Belo Horizonte;MG;2025-07-05
+24;Vanessa Vieira Silva;PF;Uberlândia;MG;2022-09-16
+25;Luciana Oliveira Ribeiro;PF;Rio de Janeiro;RJ;2024-08-09
+26;Teixeira Contabilidade;PJ;São Paulo;SP;2024-05-31
+27;Camila Gomes Costa;PF;Goiânia;GO;2025-04-30
+28;Felipe Souza Teixeira;PF;Belo Horizonte;MG;2023-07-06
+29;Henrique Pinto Fonseca;PF;São Paulo;SP;2024-08-15
+30;Pinto Logística;PJ;Rio de Janeiro;RJ;2021-11-14
+31;Diego Gomes Ferreira;PF;Goiânia;GO;2023-07-20
+32;Juliana Pinto Costa;PF;Belo Horizonte;MG;2025-09-13
+33;Letícia Silva Resende;PF;Contagem;MG;2022-09-25
+34;Felipe Martins Coelho;PF;São Paulo;SP;2025-08-16
+35;Sônia Ferreira Mendes;PF;Vitória;ES;2023-11-09
+36;Vanessa Gomes Nunes;PF;São Paulo;SP;2025-03-17
+37;Aline Vieira Azevedo;PF;Contagem;MG;2022-05-17
+38;Leandro Rodrigues Cardoso;PF;Campinas;SP;2023-06-03
+39;Tatiane Gomes Vieira;PF;Brasília;DF;2024-08-08
+40;Beatriz Carvalho Batista;PF;Campinas;SP;2025-04-08
+41;Fernanda Rodrigues Costa;PF;São Paulo;SP;2023-12-14
+42;Fernanda Barbosa Oliveira;PF;Salvador;BA;2025-04-07
+43;Paulo Nascimento Araújo;PF;Campinas;SP;2024-12-17
+44;Rocha Construtora;PJ;Belo Horizonte;MG;2025-03-10
+45;Sérgio Martins Nascimento;PF;São Paulo;SP;2023-06-18
+46;Cristina Costa Rodrigues;PF;Vitória;ES;2023-08-19
+47;Thiago Souza Rocha;PF;Campinas;SP;2023-10-18
+48;Renata Ribeiro Coelho;PF;Belo Horizonte;MG;2022-10-08
+49;Rodrigues Agência;PJ;São Paulo;SP;2023-04-17
+50;Leandro Nunes Oliveira;PF;Campinas;SP;2024-02-21
+51;Débora Campos Coelho;PF;Uberlândia;MG;2024-09-25
+52;Márcio Freitas Resende;PF;Contagem;MG;2024-03-06
+53;Vinícius Rocha Araújo;PF;Belo Horizonte;MG;2022-12-29
+54;Ferreira Imobiliária Ltda;PJ;São Paulo;SP;2021-08-15
+55;Alexandre Gomes Cardoso;PF;Brasília;DF;2024-10-07
+56;Alexandre Ribeiro Azevedo;PF;São Paulo;SP;2024-02-19
+57;Marcelo Oliveira Rodrigues;PF;Campinas;SP;2024-08-27
+58;João Moura Silva;PF;Contagem;MG;2024-08-25
+59;Henrique Machado Santos;PF;Belo Horizonte;MG;2021-08-21
+60;Araújo Agência & Filhos;PJ;Contagem;MG;2022-02-14
+61;Marcelo Campos Cardoso;PF;Juiz de Fora;MG;2022-01-27
+62;Walter Campos Araújo;PF;Vitória;ES;2021-11-14
+63;Sônia Gomes Oliveira;PF;São Paulo;SP;2025-05-26
+64;Fernanda Rocha Ferreira;PF;Vitória;ES;2023-10-01
+65;Batista Representações;PJ;Vitória;ES;2025-06-09
+66;Ricardo Nunes Monteiro;PF;Brasília;DF;2024-03-25
+67;Leandro Pinto Nascimento;PF;Belo Horizonte;MG;2025-02-03
+68;Juliana Teixeira Nascimento;PF;Rio de Janeiro;RJ;2025-10-21
+69;Bruno Oliveira Barbosa;PF;São Paulo;SP;2025-08-14
+70;Vinícius Nascimento Costa;PF;Uberlândia;MG;2023-09-18
+71;Priscila Pinto Campos;PF;Rio de Janeiro;RJ;2024-08-25
+72;Vanessa Rocha Azevedo;PF;Belo Horizonte;MG;2022-01-14
+73;Bruno Ribeiro Teixeira;PF;Contagem;MG;2022-06-14
+74;Rafael Gomes Silva;PF;São Paulo;SP;2025-02-07
+75;Bianca Araújo Gomes;PF;Belo Horizonte;MG;2024-02-15
+76;Nunes Academia;PJ;São Paulo;SP;2024-04-22
+77;Walter Almeida Martins;PF;Goiânia;GO;2023-09-19
+78;Isabela Rodrigues Rocha;PF;São Paulo;SP;2023-11-29
+79;Alexandre Nascimento Monteiro;PF;Contagem;MG;2023-10-11
+80;Priscila Barbosa Almeida;PF;São Paulo;SP;2023-08-01
+81;Lucas Araújo Rodrigues;PF;Uberlândia;MG;2024-04-22
+82;Henrique Nunes Campos;PF;Belo Horizonte;MG;2025-10-11
+83;Fábio Machado Martins;PF;Brasília;DF;2025-05-17
+84;Luciana Souza Resende;PF;São Paulo;SP;2024-02-01
+85;Camila Rocha Gomes;PF;Belo Horizonte;MG;2023-02-26
+86;Henrique Moura Machado;PF;São Paulo;SP;2021-11-17
+87;Carlos Araújo Batista;PF;Goiânia;GO;2025-10-03
+88;Rafael Almeida Batista;PF;Juiz de Fora;MG;2024-10-02
+89;Rafael Almeida Araújo;PF;Contagem;MG;2022-07-13
+90;Márcio Ribeiro Nascimento;PF;São Paulo;SP;2022-11-18
+91;Priscila Cardoso Moreira;PF;Belo Horizonte;MG;2025-03-09
+92;Felipe Campos Martins;PF;Campinas;SP;2025-02-14
+93;Mariana Nunes Dias;PF;São Paulo;SP;2022-12-06
+94;Sérgio Rodrigues Ribeiro;PF;Belo Horizonte;MG;2025-08-25
+95;Teixeira Contabilidade Coelho;PJ;Belo Horizonte;MG;2025-11-14
+96;Tatiane Vieira Araújo;PF;Vitória;ES;2021-12-27
+97;Diego Souza Pereira;PF;Uberlândia;MG;2025-06-03
+98;André Cardoso Nunes;PF;Vitória;ES;2025-09-27
+99;Ferreira Mercado;PJ;Juiz de Fora;MG;2025-04-02
+100;Thiago Mendes Nascimento;PF;Brasília;DF;2025-06-19
+101;Fernanda Carvalho Martins;PF;Belo Horizonte;MG;2021-02-23
+102;Márcio Teixeira Nunes;PF;São Paulo;SP;2021-11-02
+103;Sônia Ribeiro Silva;PF;Contagem;MG;2021-04-16
+104;Felipe Machado Freitas;PF;Contagem;MG;2022-05-19
+105;Paulo Mendes Pereira;PF;Juiz de Fora;MG;2022-07-08
+106;Renata Rodrigues Costa;PF;Vitória;ES;2024-06-07
+107;Letícia Souza Monteiro;PF;Goiânia;GO;2024-09-11
+108;Carvalho Odontologia;PJ;Uberlândia;MG;2025-06-09
+109;Isabela Rocha Rodrigues;PF;Belo Horizonte;MG;2021-06-14
+110;Ana Rocha Oliveira;PF;Juiz de Fora;MG;2024-03-12
+111;Leandro Araújo Martins;PF;Salvador;BA;2024-03-31
+112;Otávio Pereira Costa;PF;Goiânia;GO;2022-03-15
+113;Gustavo Dias Monteiro;PF;Belo Horizonte;MG;2024-08-06
+114;Mariana Azevedo Ferreira;PF;Rio de Janeiro;RJ;2023-04-07
+115;Teixeira Clínica EPP;PJ;Juiz de Fora;MG;2023-04-20
+116;Carolina Pinto Resende;PF;Campinas;SP;2025-03-23
+117;Mariana Batista Batista;PF;Rio de Janeiro;RJ;2021-07-17
+118;Felipe Fonseca Almeida;PF;Belo Horizonte;MG;2023-01-29
+119;Eduardo Souza Campos;PF;Contagem;MG;2021-10-20
+120;Ana Dias Cardoso;PF;São Paulo;SP;2025-06-12
+121;Machado Auto Peças;PJ;Juiz de Fora;MG;2023-05-10
+122;Letícia Fonseca Oliveira;PF;Juiz de Fora;MG;2021-07-20
+123;Paulo Martins Carvalho;PF;Campinas;SP;2023-04-20
+124;Bianca Campos Oliveira;PF;Rio de Janeiro;RJ;2025-10-01
+125;Sérgio Costa Fonseca;PF;São Paulo;SP;2025-11-07
+126;Mendes Engenharia & Filhos;PJ;Belo Horizonte;MG;2025-10-17
+127;Elaine Costa Moreira;PF;Contagem;MG;2021-06-24
+128;Vieira Odontologia Ltda;PJ;Juiz de Fora;MG;2022-04-12
+129;Rodrigo Silva Pereira;PF;São Paulo;SP;2021-12-22
+130;Simone Martins Costa;PF;Goiânia;GO;2021-02-24
+131;Carlos Santos Araújo;PF;Belo Horizonte;MG;2024-07-18
+132;Débora Costa Azevedo;PF;Contagem;MG;2023-12-29
+133;Luciana Costa Campos;PF;Rio de Janeiro;RJ;2022-07-24
+134;Souza Mercado ME Carvalho;PJ;São Paulo;SP;2023-01-12
+135;Otávio Monteiro Silva;PF;Contagem;MG;2021-01-13
+136;Renata Freitas Ribeiro;PF;Belo Horizonte;MG;2024-03-04
+137;Rodrigues Representações;PJ;Brasília;DF;2025-10-17
+138;Walter Machado Nunes;PF;Salvador;BA;2024-08-19
+139;Simone Nascimento Lima;PF;Rio de Janeiro;RJ;2021-05-17
+140;Moreira Distribuidora;PJ;Uberlândia;MG;2024-09-08
+141;Bruno Ferreira Moreira;PF;São Paulo;SP;2025-08-02
+142;Vinícius Coelho Teixeira;PF;Rio de Janeiro;RJ;2025-05-20
+143;Paulo Monteiro Monteiro;PF;Rio de Janeiro;RJ;2024-01-19
+144;Pinto Auto Peças;PJ;Brasília;DF;2024-10-21
+145;Marcelo Freitas Ribeiro;PF;Belo Horizonte;MG;2022-11-14
+146;Letícia Moura Freitas;PF;Rio de Janeiro;RJ;2022-11-05
+147;Silva Odontologia EPP;PJ;Belo Horizonte;MG;2021-08-18
+148;Carlos Almeida Martins;PF;Brasília;DF;2021-06-19
+149;Moura Consultoria;PJ;Belo Horizonte;MG;2022-12-12
+150;Camila Batista Souza;PF;São Paulo;SP;2021-02-12
+151;Otávio Campos Ferreira;PF;São Paulo;SP;2025-07-11
+152;Mariana Rodrigues Resende;PF;Juiz de Fora;MG;2024-08-22
+153;Bianca Coelho Cardoso;PF;São Paulo;SP;2024-10-17
+154;Carvalho Imobiliária EPP;PJ;Campinas;SP;2025-02-19
+155;Dias Clínica & Filhos;PJ;Campinas;SP;2024-11-21
+156;Rafael Ferreira Oliveira;PF;São Paulo;SP;2021-01-17
+157;Tatiane Costa Freitas;PF;São Paulo;SP;2025-03-03
+158;Moreira Transportes;PJ;Belo Horizonte;MG;2024-10-02
+159;Rafael Azevedo Souza;PF;São Paulo;SP;2023-08-20
+160;Tatiane Costa Vieira;PF;Campinas;SP;2022-06-25
+161;Bruno Azevedo Oliveira;PF;Rio de Janeiro;RJ;2021-05-20
+162;Moura Imobiliária;PJ;Uberlândia;MG;2025-02-24
+163;Fábio Souza Azevedo;PF;São Paulo;SP;2024-03-20
+164;Fábio Batista Vieira;PF;Campinas;SP;2024-06-09
+165;Barbosa Advocacia Ltda;PJ;Belo Horizonte;MG;2023-01-17
+166;Walter Silva Silva;PF;São Paulo;SP;2024-12-13
+167;Débora Almeida Martins;PF;Vitória;ES;2024-06-09
+168;Cristina Souza Pinto;PF;Vitória;ES;2024-09-05
+169;João Resende Carvalho;PF;São Paulo;SP;2023-03-13
+170;Batista Engenharia & Filhos;PJ;São Paulo;SP;2023-02-15
+171;Aline Resende Coelho;PF;Brasília;DF;2025-07-24
+172;João Pereira Lima;PF;Contagem;MG;2024-06-29
+173;Elaine Coelho Barbosa;PF;São Paulo;SP;2021-02-13
+174;Juliana Almeida Araújo;PF;Campinas;SP;2023-12-01
+175;Larissa Azevedo Araújo;PF;Contagem;MG;2023-08-21
+176;Cristina Souza Teixeira;PF;Belo Horizonte;MG;2023-03-17
+177;Diego Gomes Moreira;PF;São Paulo;SP;2022-05-08
+178;Juliana Carvalho Nascimento;PF;Juiz de Fora;MG;2022-03-11
+179;Juliana Carvalho Dias;PF;Belo Horizonte;MG;2022-01-22
+180;Vanessa Freitas Resende;PF;Brasília;DF;2024-09-18
+181;Alexandre Ferreira Pinto;PF;São Paulo;SP;2024-07-19
+182;Priscila Freitas Ferreira;PF;Juiz de Fora;MG;2024-01-31
+183;Henrique Campos Silva;PF;São Paulo;SP;2021-03-08
+184;Otávio Santos Fonseca;PF;Rio de Janeiro;RJ;2022-09-11
+185;Souza Agência & Filhos;PJ;Salvador;BA;2024-09-21
+186;Nascimento Papelaria;PJ;São Paulo;SP;2023-02-17
+187;Batista Distribuidora & Filhos;PJ;Campinas;SP;2022-07-05
+188;Priscila Campos Costa;PF;Uberlândia;MG;2023-03-04
+189;Juliana Dias Azevedo;PF;Rio de Janeiro;RJ;2021-11-07
+190;Lucas Costa Costa;PF;São Paulo;SP;2024-05-14
+191;Rocha Consultoria & Filhos;PJ;São Paulo;SP;2024-11-27
+192;Simone Costa Nunes;PF;São Paulo;SP;2023-01-05
+193;Luciana Ribeiro Nascimento;PF;Rio de Janeiro;RJ;2021-11-04
+194;Henrique Moreira Araújo;PF;Belo Horizonte;MG;2025-06-27
+195;Carolina Santos Teixeira;PF;Belo Horizonte;MG;2022-03-19
+196;Lucas Nunes Dias;PF;Belo Horizonte;MG;2022-09-11
+197;Henrique Carvalho Barbosa;PF;Belo Horizonte;MG;2021-11-15
+198;Alexandre Nascimento Gomes;PF;Rio de Janeiro;RJ;2023-12-21
+199;Santos Mercado & Filhos;PJ;Brasília;DF;2021-08-01
+200;Fernanda Martins Campos;PF;Campinas;SP;2025-11-10
+201;Beatriz Vieira Lima;PF;Juiz de Fora;MG;2024-11-25
+202;Fábio Pereira Pereira;PF;Belo Horizonte;MG;2024-08-23
+203;Sônia Rocha Araújo;PF;Belo Horizonte;MG;2024-11-28
+204;Pinto Representações & Filhos;PJ;Juiz de Fora;MG;2025-04-29
+205;Leandro Moreira Ferreira;PF;Rio de Janeiro;RJ;2023-12-17
+206;Débora Resende Batista;PF;Belo Horizonte;MG;2023-04-25
+207;Juliana Rodrigues Machado;PF;Rio de Janeiro;RJ;2024-06-03
+208;Letícia Carvalho Dias;PF;Belo Horizonte;MG;2025-03-22
+209;Isabela Oliveira Ferreira;PF;Goiânia;GO;2021-09-22
+210;André Almeida Silva;PF;Belo Horizonte;MG;2021-08-14
+211;Vanessa Martins Moreira;PF;Belo Horizonte;MG;2024-04-15
+212;Rodrigo Gomes Fonseca;PF;São Paulo;SP;2025-07-08
+213;Coelho Mercado;PJ;São Paulo;SP;2024-08-21
+214;Fernanda Monteiro Fonseca;PF;Uberlândia;MG;2024-03-02
+215;Bruno Cardoso Martins;PF;Vitória;ES;2025-06-30
+216;Costa Transportes;PJ;Juiz de Fora;MG;2023-11-12
+217;Almeida Papelaria;PJ;São Paulo;SP;2024-11-28
+218;Luciana Ribeiro Coelho;PF;São Paulo;SP;2021-01-27
+219;Beatriz Mendes Coelho;PF;Contagem;MG;2022-10-11
+220;Vinícius Moura Santos;PF;São Paulo;SP;2022-06-14
+221;Moura Farmácia Ltda;PJ;Belo Horizonte;MG;2022-01-30
+222;Otávio Almeida Martins;PF;Belo Horizonte;MG;2022-06-22
+223;Priscila Pinto Vieira;PF;São Paulo;SP;2024-11-14
+224;Henrique Cardoso Vieira;PF;Belo Horizonte;MG;2024-04-07
+225;Sérgio Rocha Nascimento;PF;Contagem;MG;2025-07-31
+226;Ricardo Costa Azevedo;PF;Contagem;MG;2024-11-11
+227;Bianca Rocha Ferreira;PF;Juiz de Fora;MG;2023-02-01
+228;Cristina Costa Barbosa;PF;Brasília;DF;2025-06-04
+229;Marcelo Vieira Pinto;PF;Rio de Janeiro;RJ;2024-01-16
+230;Felipe Mendes Ribeiro;PF;Belo Horizonte;MG;2025-03-04
+231;Sérgio Gomes Souza;PF;Goiânia;GO;2021-12-16
+232;Simone Pinto Campos;PF;Rio de Janeiro;RJ;2024-08-18
+233;Alexandre Campos Machado;PF;Vitória;ES;2025-05-03
+234;Sônia Costa Azevedo;PF;Campinas;SP;2023-05-31
+235;Thiago Cardoso Pereira;PF;Uberlândia;MG;2021-12-12
+236;Rodrigo Batista Souza;PF;Belo Horizonte;MG;2025-11-03
+237;Patrícia Mendes Carvalho;PF;Belo Horizonte;MG;2024-06-26
+238;Souza Representações ME;PJ;Uberlândia;MG;2024-04-07
+239;Elaine Silva Silva;PF;Uberlândia;MG;2022-10-22
+240;Vieira Representações EPP;PJ;Contagem;MG;2025-08-10
+241;Camila Azevedo Araújo;PF;São Paulo;SP;2025-01-12
+242;Camila Batista Pereira;PF;São Paulo;SP;2023-03-16
+243;Almeida Papelaria Ltda;PJ;Juiz de Fora;MG;2022-10-24
+244;Moura Imobiliária ME;PJ;Uberlândia;MG;2023-04-21
+245;Sérgio Nunes Costa;PF;Rio de Janeiro;RJ;2021-04-20
+246;Márcio Nascimento Fonseca;PF;Belo Horizonte;MG;2025-09-04
+247;Elaine Teixeira Pereira;PF;São Paulo;SP;2022-04-30
+248;Otávio Barbosa Machado;PF;Belo Horizonte;MG;2025-09-05
+249;André Dias Vieira;PF;Juiz de Fora;MG;2021-08-06
+250;Elaine Vieira Oliveira;PF;Brasília;DF;2023-05-02
+251;Vinícius Machado Mendes;PF;Belo Horizonte;MG;2024-11-13
+252;Oliveira Logística;PJ;Contagem;MG;2023-02-09
+253;Sônia Dias Ribeiro;PF;Brasília;DF;2025-03-04
+254;Larissa Oliveira Martins;PF;Rio de Janeiro;RJ;2023-09-15
+255;Henrique Mendes Teixeira;PF;Rio de Janeiro;RJ;2022-12-25
+256;Rodrigo Gomes Fonseca Fonseca;PF;Campinas;SP;2023-04-04
+257;Ribeiro Odontologia EPP;PJ;Goiânia;GO;2023-12-09
+258;Simone Moura Machado;PF;Rio de Janeiro;RJ;2024-10-02
+259;Eduardo Moreira Carvalho;PF;Contagem;MG;2025-07-02
+260;Eduardo Carvalho Freitas;PF;Betim;MG;2025-09-18
+261;Débora Carvalho Araújo;PF;São Paulo;SP;2022-04-06
+262;Souza Odontologia;PJ;Belo Horizonte;MG;2023-04-28
+263;Rodrigo Cardoso Lima;PF;Rio de Janeiro;RJ;2023-03-29
+264;Batista Clínica;PJ;Belo Horizonte;MG;2024-03-15
+265;Patrícia Carvalho Monteiro;PF;São Paulo;SP;2022-12-23
+266;Juliana Rocha Costa;PF;Rio de Janeiro;RJ;2025-05-12
+267;Walter Ribeiro Ribeiro;PF;Contagem;MG;2021-04-06
+268;Mariana Araújo Freitas;PF;Belo Horizonte;MG;2023-03-24
+269;Azevedo Consultoria;PJ;Belo Horizonte;MG;2025-07-03
+270;Paulo Pinto Mendes;PF;Juiz de Fora;MG;2025-10-14
+271;André Resende Costa;PF;Salvador;BA;2024-08-23
+272;Patrícia Santos Ribeiro;PF;Salvador;BA;2023-01-08
+273;Carvalho Engenharia EPP;PJ;Belo Horizonte;MG;2025-01-28
+274;Sérgio Ribeiro Moura;PF;Campinas;SP;2024-05-24
+275;Souza Odontologia Souza;PJ;Belo Horizonte;MG;2024-05-10
+276;Marcelo Almeida Ferreira;PF;Juiz de Fora;MG;2025-06-08
+277;Juliana Almeida Pinto;PF;Uberlândia;MG;2024-09-02
+278;Juliana Ferreira Nascimento;PF;Juiz de Fora;MG;2024-11-10
+279;Bruno Vieira Azevedo;PF;Contagem;MG;2024-05-23
+280;Paulo Lima Rodrigues;PF;Rio de Janeiro;RJ;2024-09-27
+281;Sônia Carvalho Moura;PF;Brasília;DF;2025-10-15
+282;Martins Clínica & Filhos;PJ;São Paulo;SP;2024-08-25
+283;Priscila Silva Gomes;PF;Rio de Janeiro;RJ;2021-09-10
+284;Sérgio Costa Oliveira;PF;São Paulo;SP;2023-12-09
+285;Beatriz Pinto Rodrigues;PF;Belo Horizonte;MG;2025-07-29
+286;Juliana Freitas Lima;PF;Rio de Janeiro;RJ;2022-05-22
+287;Alexandre Costa Barbosa;PF;Belo Horizonte;MG;2022-10-18
+288;Renata Moura Machado;PF;São Paulo;SP;2022-09-10
+289;Walter Pinto Cardoso;PF;Belo Horizonte;MG;2023-07-11
+290;Letícia Resende Gomes;PF;São Paulo;SP;2025-08-22
+291;Aline Costa Gomes;PF;Goiânia;GO;2023-04-03
+292;Lucas Almeida Rodrigues;PF;Belo Horizonte;MG;2025-07-08
+293;Pinto Imobiliária & Filhos;PJ;Contagem;MG;2023-10-13
+294;Moreira Mercado;PJ;Contagem;MG;2023-10-15
+295;Tatiane Teixeira Ribeiro;PF;Campinas;SP;2025-05-13
+296;Larissa Lima Coelho;PF;São Paulo;SP;2023-07-28
+297;Patrícia Oliveira Teixeira;PF;Belo Horizonte;MG;2024-06-12
+298;João Santos Moreira;PF;Contagem;MG;2024-08-11
+299;Almeida Odontologia ME;PJ;São Paulo;SP;2024-05-08
+300;Bianca Fonseca Santos;PF;Goiânia;GO;2024-11-30
+301;Beatriz Martins Pereira;PF;Contagem;MG;2022-09-29
+302;Rodrigo Fonseca Carvalho;PF;São Paulo;SP;2024-05-21
+303;Fernanda Costa Gomes;PF;Betim;MG;2025-07-24
+304;Isabela Machado Oliveira;PF;Juiz de Fora;MG;2025-07-01
+305;Carlos Ferreira Araújo;PF;Rio de Janeiro;RJ;2025-10-16
+306;Alexandre Ferreira Cardoso;PF;Contagem;MG;2024-04-15
+307;Azevedo Contabilidade ME;PJ;Belo Horizonte;MG;2024-06-09
+308;Sérgio Ferreira Cardoso;PF;Belo Horizonte;MG;2024-11-02
+309;Vieira Agência;PJ;São Paulo;SP;2025-02-07
+310;Nunes Contabilidade EPP;PJ;Belo Horizonte;MG;2025-07-08
+311;Fernanda Silva Lima;PF;São Paulo;SP;2022-11-26
+312;Rafael Freitas Ferreira;PF;Belo Horizonte;MG;2023-08-31
+313;Larissa Rodrigues Moreira;PF;Contagem;MG;2023-05-11
+314;Thiago Machado Souza;PF;Salvador;BA;2022-09-12
+315;Sônia Dias Costa;PF;Goiânia;GO;2023-02-03
+316;Mariana Moreira Ferreira;PF;Betim;MG;2025-09-09
+317;Ana Araújo Machado;PF;Belo Horizonte;MG;2023-11-11
+318;Fernanda Fonseca Santos;PF;Rio de Janeiro;RJ;2024-09-14
+319;Teixeira Engenharia EPP;PJ;São Paulo;SP;2022-01-06
+320;Fábio Santos Nascimento;PF;Vitória;ES;2021-04-21
+321;Rodrigo Souza Ribeiro;PF;São Paulo;SP;2025-03-13
+322;Vanessa Lima Carvalho;PF;Goiânia;GO;2023-11-14
+323;Beatriz Resende Martins;PF;Belo Horizonte;MG;2022-03-14
+324;Mariana Teixeira Silva;PF;Juiz de Fora;MG;2022-12-29
+325;Ricardo Ribeiro Freitas;PF;Belo Horizonte;MG;2022-05-03
+326;Ricardo Pinto Batista;PF;Vitória;ES;2023-08-18
+327;Débora Coelho Gomes;PF;Contagem;MG;2024-01-07
+328;Renata Souza Nascimento;PF;São Paulo;SP;2022-05-02
+329;Natália Carvalho Resende;PF;São Paulo;SP;2023-07-21
+330;Rodrigo Araújo Carvalho;PF;Goiânia;GO;2025-03-16
+331;Gustavo Pereira Lima;PF;Uberlândia;MG;2021-07-12
+332;Leandro Mendes Costa;PF;Belo Horizonte;MG;2023-06-25
+333;Luciana Vieira Almeida;PF;Goiânia;GO;2024-10-28
+334;Aline Rocha Gomes;PF;Vitória;ES;2023-03-26
+335;Gustavo Batista Ferreira;PF;Salvador;BA;2025-04-16
+336;Beatriz Vieira Pereira;PF;Goiânia;GO;2021-09-05
+337;Moreira Restaurante & Filhos;PJ;São Paulo;SP;2023-05-26
+338;Fábio Mendes Santos;PF;São Paulo;SP;2023-11-15
+339;Vinícius Pinto Machado;PF;São Paulo;SP;2025-09-16
+340;Monteiro Distribuidora ME;PJ;Goiânia;GO;2024-03-23
+341;Aline Pereira Nunes;PF;São Paulo;SP;2024-01-15
+342;Walter Moura Ribeiro;PF;Rio de Janeiro;RJ;2022-10-11
+343;Rocha Imobiliária Ltda;PJ;Contagem;MG;2023-08-26
+344;Machado Restaurante;PJ;Belo Horizonte;MG;2023-01-30
+345;Ana Campos Cardoso;PF;Uberlândia;MG;2024-03-28
+346;João Monteiro Souza;PF;Salvador;BA;2022-12-14
+347;Carlos Azevedo Nascimento;PF;Betim;MG;2025-05-31
+348;Priscila Ribeiro Santos;PF;Brasília;DF;2025-03-26
+349;João Batista Barbosa;PF;Rio de Janeiro;RJ;2022-10-02
+350;Felipe Coelho Cardoso;PF;Campinas;SP;2023-04-04
+351;Nascimento Escola;PJ;Belo Horizonte;MG;2024-09-23
+352;Fernanda Resende Oliveira;PF;Uberlândia;MG;2023-11-07
+353;Letícia Ferreira Vieira;PF;São Paulo;SP;2022-08-19
+354;Henrique Pereira Campos;PF;Juiz de Fora;MG;2023-06-05
+355;Fábio Azevedo Coelho;PF;Brasília;DF;2024-03-27
+356;Beatriz Ribeiro Fonseca;PF;Betim;MG;2023-06-23
+357;Vinícius Fonseca Cardoso;PF;São Paulo;SP;2024-06-25
+358;Carolina Souza Nascimento;PF;Rio de Janeiro;RJ;2021-10-08
+359;Martins Studio;PJ;Brasília;DF;2025-02-28
+360;Thiago Campos Rodrigues;PF;Campinas;SP;2024-07-11
+361;João Ribeiro Batista;PF;São Paulo;SP;2025-08-13
+362;Rafael Freitas Teixeira;PF;Vitória;ES;2023-09-22
+363;Aline Rocha Almeida;PF;Salvador;BA;2025-10-05
+364;Alexandre Rodrigues Coelho;PF;Campinas;SP;2024-04-11
+365;Beatriz Resende Freitas;PF;São Paulo;SP;2021-02-09
+366;Araújo Mercado ME;PJ;Rio de Janeiro;RJ;2021-07-21
+367;Priscila Ferreira Souza;PF;São Paulo;SP;2023-11-27
+368;Fernanda Moreira Rocha;PF;São Paulo;SP;2025-11-09
+369;Ferreira Odontologia EPP;PJ;Campinas;SP;2024-11-29
+370;Silva Representações;PJ;Belo Horizonte;MG;2025-04-08
+371;Ricardo Araújo Coelho;PF;Contagem;MG;2021-10-12
+372;Larissa Almeida Oliveira;PF;Goiânia;GO;2023-10-22
+373;Bianca Machado Batista;PF;Campinas;SP;2024-03-18
+374;Cristina Souza Nunes;PF;Rio de Janeiro;RJ;2023-12-24
+375;Camila Monteiro Coelho;PF;São Paulo;SP;2022-12-07
+376;João Resende Dias;PF;São Paulo;SP;2025-10-20
+377;Juliana Campos Dias;PF;Belo Horizonte;MG;2023-03-27
+378;Thiago Rodrigues Rocha;PF;Brasília;DF;2024-03-17
+379;André Gomes Araújo;PF;São Paulo;SP;2025-01-29
+380;Carvalho Transportes EPP;PJ;São Paulo;SP;2023-10-28
+381;Walter Mendes Coelho;PF;Contagem;MG;2022-08-26
+382;Lucas Barbosa Resende;PF;Uberlândia;MG;2021-11-10
+383;Tatiane Moreira Nascimento;PF;Belo Horizonte;MG;2025-08-06
+384;Lima Restaurante ME;PJ;Salvador;BA;2024-04-03
+385;Machado Distribuidora;PJ;São Paulo;SP;2025-04-05
+386;Luciana Coelho Nunes;PF;Rio de Janeiro;RJ;2024-05-02
+387;Larissa Machado Rocha;PF;Belo Horizonte;MG;2025-02-22
+388;Costa Construtora EPP;PJ;Betim;MG;2024-11-17
+389;Otávio Vieira Fonseca;PF;Campinas;SP;2022-09-09
+390;Campos Engenharia;PJ;Campinas;SP;2021-11-01
+391;Aline Coelho Barbosa;PF;São Paulo;SP;2024-04-06
+392;Fábio Nascimento Silva;PF;São Paulo;SP;2023-01-16
+393;Azevedo Studio;PJ;Goiânia;GO;2025-02-10
+394;Leandro Pinto Almeida;PF;Belo Horizonte;MG;2021-12-21
+395;Natália Vieira Moreira;PF;Belo Horizonte;MG;2023-03-12
+396;Rodrigues Restaurante;PJ;São Paulo;SP;2025-08-12
+397;Rafael Oliveira Batista;PF;Goiânia;GO;2022-11-29
+398;Diego Cardoso Cardoso;PF;São Paulo;SP;2023-08-20
+399;Pereira Construtora;PJ;Uberlândia;MG;2022-05-21
+400;Santos Odontologia Ltda;PJ;Contagem;MG;2021-05-08
+401;Priscila Batista Silva;PF;Belo Horizonte;MG;2024-11-11
+402;André Costa Barbosa;PF;Salvador;BA;2021-12-01
+403;Machado Auto Peças Mendes;PJ;Betim;MG;2022-02-18
+404;Renata Rocha Coelho;PF;Contagem;MG;2022-05-29
+405;Thiago Pinto Cardoso;PF;Belo Horizonte;MG;2024-07-09
+406;Lucas Campos Nascimento;PF;São Paulo;SP;2025-04-08
+407;Rafael Oliveira Souza;PF;Belo Horizonte;MG;2025-02-14
+408;Diego Moreira Silva;PF;São Paulo;SP;2021-06-05
+409;Paulo Monteiro Coelho;PF;Salvador;BA;2025-10-23
+410;Henrique Ferreira Ferreira;PF;São Paulo;SP;2024-07-28
+411;Márcio Santos Martins;PF;Betim;MG;2024-06-23
+412;Leandro Gomes Pinto;PF;São Paulo;SP;2022-12-03
+413;Diego Ferreira Fonseca;PF;São Paulo;SP;2023-02-04
+414;Lucas Araújo Oliveira;PF;Contagem;MG;2025-04-17
+415;Simone Moreira Gomes;PF;Belo Horizonte;MG;2023-07-28
+416;Tatiane Dias Machado;PF;Rio de Janeiro;RJ;2022-08-31
+417;Beatriz Araújo Cardoso;PF;Juiz de Fora;MG;2025-02-22
+418;Patrícia Mendes Mendes;PF;São Paulo;SP;2023-04-04
+419;Ana Mendes Araújo;PF;Rio de Janeiro;RJ;2024-05-29
+420;Bianca Campos Santos;PF;Belo Horizonte;MG;2025-05-03
+421;Paulo Moreira Azevedo;PF;Campinas;SP;2022-11-03
+422;Paulo Souza Moreira;PF;Juiz de Fora;MG;2023-08-14
+423;Leandro Gomes Nascimento;PF;Uberlândia;MG;2024-08-15
+424;Gustavo Almeida Moreira;PF;Belo Horizonte;MG;2024-09-25
+425;Barbosa Farmácia ME;PJ;Campinas;SP;2024-10-15
+426;Fernanda Almeida Rodrigues;PF;Belo Horizonte;MG;2025-06-11
+427;Thiago Dias Pereira;PF;Uberlândia;MG;2023-07-07
+428;Felipe Nascimento Cardoso;PF;Belo Horizonte;MG;2023-06-06
+429;Cristina Pereira Batista;PF;Uberlândia;MG;2023-10-27
+430;Cristina Costa Nascimento;PF;Belo Horizonte;MG;2021-08-26
+431;Vanessa Souza Fonseca;PF;Brasília;DF;2025-11-10
+432;Bruno Nascimento Nunes;PF;Rio de Janeiro;RJ;2025-06-06
+433;Cristina Moreira Mendes;PF;Rio de Janeiro;RJ;2023-03-07
+434;Simone Carvalho Monteiro;PF;Belo Horizonte;MG;2023-03-26
+435;Juliana Ribeiro Pereira;PF;São Paulo;SP;2025-08-27
+436;Pereira Escola;PJ;São Paulo;SP;2022-06-21
+437;Fábio Moreira Nunes;PF;Goiânia;GO;2024-11-02
+438;Débora Souza Coelho;PF;Betim;MG;2025-04-17
+439;Rocha Representações ME;PJ;Rio de Janeiro;RJ;2021-06-05
+440;Teixeira Academia ME;PJ;Belo Horizonte;MG;2025-10-26
+441;Camila Nunes Teixeira;PF;Belo Horizonte;MG;2021-05-05
+442;Fonseca Consultoria;PJ;Brasília;DF;2024-10-21
+443;Beatriz Rodrigues Almeida;PF;Uberlândia;MG;2024-04-17
+444;Alexandre Machado Costa;PF;São Paulo;SP;2021-01-10
+445;Vieira Transportes;PJ;Brasília;DF;2022-11-12
+446;Eduardo Lima Rodrigues;PF;Belo Horizonte;MG;2025-09-13
+447;Renata Barbosa Ferreira;PF;Rio de Janeiro;RJ;2022-05-18
+448;Alexandre Pinto Machado;PF;Belo Horizonte;MG;2024-04-22
+449;Lima Distribuidora;PJ;São Paulo;SP;2021-03-09
+450;Fábio Azevedo Freitas;PF;São Paulo;SP;2025-10-28
+451;Simone Oliveira Coelho;PF;Belo Horizonte;MG;2025-03-19
+452;Patrícia Costa Costa;PF;Brasília;DF;2021-03-15
+453;Débora Souza Oliveira;PF;Brasília;DF;2022-12-07
+454;Juliana Araújo Fonseca;PF;Campinas;SP;2025-07-14
+455;Márcio Oliveira Lima;PF;Goiânia;GO;2024-02-02
+456;Márcio Freitas Almeida;PF;Vitória;ES;2025-10-07
+457;Santos Farmácia;PJ;Goiânia;GO;2021-10-15
+458;Gustavo Moura Carvalho;PF;São Paulo;SP;2023-12-06
+459;Débora Moreira Vieira;PF;Belo Horizonte;MG;2023-02-25
+460;Alexandre Nascimento Nascimento;PF;Campinas;SP;2024-02-27
+461;Simone Pereira Machado;PF;Brasília;DF;2021-05-01
+462;Priscila Pinto Ferreira;PF;São Paulo;SP;2024-10-06
+463;Santos Imobiliária ME;PJ;Juiz de Fora;MG;2024-03-22
+464;Luciana Fonseca Batista;PF;São Paulo;SP;2025-03-06
+465;Camila Nunes Cardoso;PF;Belo Horizonte;MG;2022-06-28
+466;Moura Odontologia;PJ;Uberlândia;MG;2024-08-18
+467;Rodrigo Almeida Dias;PF;Juiz de Fora;MG;2024-10-26
+468;Walter Ribeiro Moura;PF;Rio de Janeiro;RJ;2024-12-08
+469;Vinícius Almeida Cardoso;PF;Belo Horizonte;MG;2024-08-14
+470;Walter Coelho Carvalho;PF;São Paulo;SP;2023-11-06
+471;Alexandre Campos Rocha;PF;Uberlândia;MG;2024-03-23
+472;Natália Rocha Martins;PF;Goiânia;GO;2024-12-07
+473;Fernanda Campos Vieira;PF;Campinas;SP;2025-11-08
+474;Lucas Gomes Rocha;PF;Uberlândia;MG;2022-07-17
+475;Souza Imobiliária EPP;PJ;Brasília;DF;2023-08-23
+476;Juliana Pereira Nunes;PF;Betim;MG;2025-03-17
+477;Débora Batista Pereira;PF;São Paulo;SP;2022-11-03
+478;Simone Ribeiro Teixeira;PF;São Paulo;SP;2025-07-31
+479;Fábio Araújo Lima;PF;Juiz de Fora;MG;2025-04-05
+480;Isabela Nascimento Campos;PF;Belo Horizonte;MG;2025-06-12
+481;Thiago Oliveira Vieira;PF;Campinas;SP;2024-12-13
+482;Leandro Pinto Gomes;PF;São Paulo;SP;2023-04-24
+483;Dias Odontologia;PJ;Vitória;ES;2023-06-09
+484;Machado Construtora;PJ;Belo Horizonte;MG;2025-04-20
+485;Débora Lima Rodrigues;PF;Uberlândia;MG;2024-05-23
+486;Sérgio Santos Oliveira;PF;Belo Horizonte;MG;2025-03-25
+487;Marcelo Cardoso Machado;PF;Vitória;ES;2024-11-23
+488;Fonseca Escola;PJ;Belo Horizonte;MG;2024-08-10
+489;João Machado Pereira;PF;Rio de Janeiro;RJ;2023-11-15
+490;Nascimento Studio Ltda;PJ;Belo Horizonte;MG;2022-02-09
+491;Patrícia Nascimento Cardoso;PF;Contagem;MG;2022-05-22
+492;Larissa Fonseca Monteiro;PF;Rio de Janeiro;RJ;2022-04-28
+493;Isabela Gomes Teixeira;PF;Vitória;ES;2024-07-02
+494;Carlos Batista Lima;PF;Brasília;DF;2021-02-03
+495;Alexandre Campos Campos;PF;Belo Horizonte;MG;2025-07-10
+496;Lucas Silva Cardoso;PF;Vitória;ES;2022-10-19
+497;Isabela Azevedo Azevedo;PF;São Paulo;SP;2023-03-31
+498;Carlos Coelho Gomes;PF;Contagem;MG;2023-05-07
+499;Barbosa Escola Ltda;PJ;Belo Horizonte;MG;2024-08-07
+500;Aline Martins Rocha;PF;Goiânia;GO;2022-08-02
+501;Walter Almeida Silva;PF;Salvador;BA;2025-04-10
+502;Priscila Ferreira Campos;PF;Contagem;MG;2022-06-25
+503;Diego Ribeiro Martins;PF;Vitória;ES;2025-10-24
+504;Marcelo Freitas Ferreira;PF;Rio de Janeiro;RJ;2024-03-30
+505;Priscila Resende Mendes;PF;Salvador;BA;2022-08-09
+506;Eduardo Moreira Moreira;PF;Brasília;DF;2023-11-11
+507;Bianca Souza Silva;PF;Belo Horizonte;MG;2024-11-11
+508;Bruno Lima Vieira;PF;Uberlândia;MG;2021-11-08
+509;Diego Batista Moreira;PF;Brasília;DF;2024-07-06
+510;Mariana Santos Dias;PF;Uberlândia;MG;2021-02-13
+511;Letícia Freitas Ferreira;PF;Belo Horizonte;MG;2022-06-10
+512;Barbosa Clínica;PJ;Brasília;DF;2025-06-18
+513;Eduardo Cardoso Cardoso;PF;Betim;MG;2025-06-28
+514;Fábio Almeida Vieira;PF;Belo Horizonte;MG;2023-02-17
+515;Beatriz Ferreira Machado;PF;São Paulo;SP;2025-05-25
+516;Fábio Mendes Campos;PF;Belo Horizonte;MG;2024-04-10
+517;Lucas Ferreira Mendes;PF;Brasília;DF;2023-01-19
+518;Bianca Coelho Teixeira;PF;São Paulo;SP;2023-01-02
+519;Simone Moura Moreira;PF;São Paulo;SP;2022-03-25
+520;Beatriz Rocha Pinto;PF;Rio de Janeiro;RJ;2024-03-01
+521;Larissa Monteiro Freitas;PF;São Paulo;SP;2025-05-23
+522;Henrique Pinto Carvalho;PF;Juiz de Fora;MG;2025-10-11
+523;Isabela Lima Araújo;PF;São Paulo;SP;2023-11-16
+524;Vanessa Machado Freitas;PF;Belo Horizonte;MG;2021-08-01
+525;Cristina Carvalho Ferreira;PF;São Paulo;SP;2022-04-01
+526;Rodrigo Santos Vieira;PF;Campinas;SP;2025-02-25
+527;Lucas Cardoso Vieira;PF;Belo Horizonte;MG;2024-09-09
+528;André Martins Nascimento;PF;São Paulo;SP;2022-09-15
+529;Resende Consultoria Ltda;PJ;Campinas;SP;2023-12-29
+530;Mendes Odontologia & Filhos;PJ;Belo Horizonte;MG;2023-07-12
+531;Dias Mercado;PJ;São Paulo;SP;2024-12-23
+532;Natália Costa Ribeiro;PF;Rio de Janeiro;RJ;2022-10-17
+533;Simone Nascimento Nunes;PF;São Paulo;SP;2022-08-06
+534;Marcelo Resende Gomes;PF;Juiz de Fora;MG;2024-01-07
+535;Diego Oliveira Ribeiro;PF;Campinas;SP;2025-01-14
+536;Bruno Coelho Freitas;PF;Uberlândia;MG;2025-01-15
+537;Luciana Freitas Ferreira;PF;Rio de Janeiro;RJ;2023-11-11
+538;Vinícius Souza Coelho;PF;Contagem;MG;2024-10-07
+539;Carlos Teixeira Monteiro;PF;Goiânia;GO;2025-07-03
+540;Campos Farmácia EPP;PJ;Rio de Janeiro;RJ;2023-10-25
+541;Elaine Dias Costa;PF;Brasília;DF;2023-08-16
+542;Bianca Araújo Lima;PF;Uberlândia;MG;2024-01-03
+543;Juliana Coelho Costa;PF;São Paulo;SP;2024-08-06
+544;Ferreira Escola;PJ;Rio de Janeiro;RJ;2023-01-02
+545;Martins Odontologia & Filhos;PJ;Belo Horizonte;MG;2024-12-22
+546;Débora Souza Fonseca;PF;Salvador;BA;2025-06-30
+547;Luciana Batista Monteiro;PF;Belo Horizonte;MG;2025-02-07
+548;Juliana Oliveira Rocha;PF;Brasília;DF;2024-03-10
+549;Otávio Pereira Azevedo;PF;Belo Horizonte;MG;2024-01-27
+550;Barbosa Papelaria & Filhos;PJ;Betim;MG;2024-06-06
+551;Beatriz Freitas Ribeiro;PF;Rio de Janeiro;RJ;2025-05-08
+552;Renata Souza Teixeira;PF;Belo Horizonte;MG;2025-03-08
+553;Mariana Moura Rocha;PF;Goiânia;GO;2022-09-12
+554;Coelho Clínica;PJ;Contagem;MG;2024-02-16
+555;Lima Logística;PJ;Rio de Janeiro;RJ;2022-05-20
+556;Letícia Costa Azevedo;PF;Belo Horizonte;MG;2024-04-30
+557;Marcelo Fonseca Gomes;PF;São Paulo;SP;2022-10-13
+558;Campos Assessoria;PJ;São Paulo;SP;2024-07-29
+559;Coelho Representações;PJ;Rio de Janeiro;RJ;2025-02-23
+560;Luciana Machado Ferreira;PF;Belo Horizonte;MG;2022-07-29
+561;Souza Imobiliária;PJ;São Paulo;SP;2023-04-21
+562;Monteiro Escola;PJ;Belo Horizonte;MG;2023-10-20
+563;Martins Odontologia & Filhos Machado;PJ;Contagem;MG;2022-07-28
+564;Coelho Distribuidora;PJ;São Paulo;SP;2025-10-14
+565;Diego Fonseca Pereira;PF;Juiz de Fora;MG;2024-10-14
+566;Henrique Costa Monteiro;PF;Belo Horizonte;MG;2024-05-06
+567;Ricardo Teixeira Coelho;PF;São Paulo;SP;2024-11-07
+568;Bruno Nunes Freitas;PF;São Paulo;SP;2023-11-13
+569;Lucas Mendes Campos;PF;São Paulo;SP;2022-12-24
+570;Rocha Papelaria Ltda;PJ;Belo Horizonte;MG;2025-07-23
+571;Luciana Vieira Cardoso;PF;Juiz de Fora;MG;2023-09-24
+572;João Silva Moreira;PF;São Paulo;SP;2025-10-25
+573;Oliveira Assessoria Ltda;PJ;São Paulo;SP;2024-08-08
+574;Moura Assessoria & Filhos;PJ;Brasília;DF;2023-12-19
+575;Renata Campos Teixeira;PF;Uberlândia;MG;2023-08-04
+576;Carolina Carvalho Dias;PF;Belo Horizonte;MG;2024-03-15
+577;Bianca Cardoso Ferreira;PF;Belo Horizonte;MG;2024-09-12
+578;Walter Carvalho Resende;PF;São Paulo;SP;2024-08-12
+579;Otávio Resende Coelho;PF;Brasília;DF;2023-10-05
+580;Eduardo Rodrigues Carvalho;PF;São Paulo;SP;2024-06-11
+581;Fábio Santos Souza;PF;Juiz de Fora;MG;2024-06-06
+582;Simone Mendes Pereira;PF;Belo Horizonte;MG;2021-12-14
+583;Sônia Azevedo Santos;PF;Uberlândia;MG;2022-03-02
+584;Pinto Contabilidade ME;PJ;Juiz de Fora;MG;2021-03-20
+585;Rodrigo Costa Teixeira;PF;São Paulo;SP;2024-01-02
+586;Elaine Cardoso Souza;PF;Juiz de Fora;MG;2025-03-13
+587;Sérgio Resende Oliveira;PF;Rio de Janeiro;RJ;2022-03-21
+588;Thiago Gomes Costa;PF;São Paulo;SP;2025-03-15
+589;Otávio Barbosa Martins;PF;Belo Horizonte;MG;2024-05-29
+590;Gustavo Machado Martins;PF;São Paulo;SP;2023-07-21
+591;Araújo Farmácia;PJ;Belo Horizonte;MG;2021-02-23
+592;Priscila Almeida Nunes;PF;São Paulo;SP;2021-01-02
+593;Gustavo Moura Ribeiro;PF;Rio de Janeiro;RJ;2025-09-27
+594;Souza Odontologia Costa;PJ;Campinas;SP;2022-09-11
+595;Mariana Rodrigues Barbosa;PF;Uberlândia;MG;2022-05-09
+596;Renata Fonseca Moura;PF;Vitória;ES;2023-07-01
+597;Walter Freitas Machado;PF;Campinas;SP;2025-09-16
+598;Camila Martins Vieira;PF;Goiânia;GO;2021-07-27
+599;Natália Barbosa Oliveira;PF;Brasília;DF;2023-02-25
+600;Larissa Lima Souza;PF;Uberlândia;MG;2023-11-15
+601;Pereira Contabilidade;PJ;Salvador;BA;2023-11-01
+602;Débora Campos Gomes;PF;Rio de Janeiro;RJ;2023-03-31
+603;Simone Souza Machado;PF;Belo Horizonte;MG;2023-04-29
+604;Carlos Pereira Moreira;PF;São Paulo;SP;2025-05-08
+605;Sônia Gomes Coelho;PF;Campinas;SP;2023-10-13
+606;Isabela Carvalho Lima;PF;Brasília;DF;2024-04-07
+607;Alexandre Moreira Azevedo;PF;Belo Horizonte;MG;2025-05-24
+608;Carlos Ribeiro Pereira;PF;São Paulo;SP;2021-01-27
+609;Tatiane Freitas Costa;PF;Campinas;SP;2021-11-14
+610;Priscila Resende Fonseca;PF;Juiz de Fora;MG;2022-12-02
+611;Walter Ferreira Monteiro;PF;Brasília;DF;2025-04-28
+612;Juliana Pereira Costa;PF;Campinas;SP;2025-05-19
+613;Paulo Moura Teixeira;PF;Brasília;DF;2024-04-07
+614;Camila Carvalho Costa;PF;Goiânia;GO;2025-10-16
+615;Rodrigo Moura Moura;PF;Belo Horizonte;MG;2021-05-25
+616;Rodrigo Martins Almeida;PF;Contagem;MG;2022-09-25
+617;Fernanda Freitas Martins;PF;Belo Horizonte;MG;2023-11-24
+618;André Dias Martins;PF;Belo Horizonte;MG;2024-07-25
+619;Rodrigo Fonseca Silva;PF;Campinas;SP;2025-05-11
+620;Diego Lima Moura;PF;Goiânia;GO;2021-07-08
+621;Leandro Moura Batista;PF;São Paulo;SP;2023-08-22
+622;Cristina Almeida Rocha;PF;São Paulo;SP;2023-04-04
+623;Cristina Barbosa Santos;PF;São Paulo;SP;2024-11-19
+624;Juliana Resende Costa;PF;Belo Horizonte;MG;2025-05-04
+625;Oliveira Mercado;PJ;Campinas;SP;2025-01-30
+626;Eduardo Lima Fonseca;PF;São Paulo;SP;2023-07-02
+627;Ricardo Teixeira Santos;PF;Contagem;MG;2021-06-02
+628;Fábio Carvalho Batista;PF;Campinas;SP;2023-01-02
+629;Mariana Teixeira Rocha;PF;Rio de Janeiro;RJ;2025-08-16
+630;Oliveira Assessoria Ltda Rocha;PJ;São Paulo;SP;2023-07-29
+631;Vanessa Silva Ferreira;PF;Belo Horizonte;MG;2024-06-16
+632;Bianca Freitas Resende;PF;Vitória;ES;2024-02-25
+633;Ana Santos Pereira;PF;Uberlândia;MG;2024-05-01
+634;Eduardo Costa Fonseca;PF;Belo Horizonte;MG;2023-07-07
+635;Aline Santos Gomes;PF;Vitória;ES;2025-06-28
+636;Rodrigues Advocacia;PJ;Belo Horizonte;MG;2023-10-09
+637;Natália Rocha Coelho;PF;São Paulo;SP;2024-05-31
+638;Fábio Mendes Souza;PF;Uberlândia;MG;2024-01-28
+639;André Dias Machado;PF;Belo Horizonte;MG;2025-02-14
+640;Dias Papelaria & Filhos;PJ;Rio de Janeiro;RJ;2023-03-08
+641;Beatriz Lima Campos;PF;Belo Horizonte;MG;2025-02-19
+642;Bianca Fonseca Rodrigues;PF;Belo Horizonte;MG;2024-08-20
+643;Ana Batista Resende;PF;Vitória;ES;2021-08-23
+644;Camila Pereira Almeida;PF;São Paulo;SP;2023-11-29
+645;Paulo Rodrigues Teixeira;PF;Belo Horizonte;MG;2024-01-16
+646;Beatriz Carvalho Nunes;PF;Betim;MG;2024-09-02
+647;Resende Auto Peças ME;PJ;Goiânia;GO;2024-05-11
+648;Beatriz Araújo Barbosa;PF;São Paulo;SP;2025-04-18
+649;Mendes Mercado Ltda;PJ;São Paulo;SP;2023-07-20
+650;Simone Costa Pinto;PF;São Paulo;SP;2024-01-08
+651;Letícia Monteiro Pinto;PF;Rio de Janeiro;RJ;2023-04-16
+652;Costa Mercado;PJ;Vitória;ES;2024-12-29
+653;Mendes Imobiliária;PJ;Belo Horizonte;MG;2021-12-20
+654;Bianca Teixeira Fonseca;PF;Goiânia;GO;2024-12-28
+655;Rodrigo Fonseca Ferreira;PF;Belo Horizonte;MG;2023-03-21
+656;Patrícia Moura Moreira;PF;Belo Horizonte;MG;2025-07-17
+657;Tatiane Batista Pinto;PF;São Paulo;SP;2024-06-14
+658;Fonseca Consultoria Ltda;PJ;Rio de Janeiro;RJ;2022-12-20
+659;Batista Farmácia;PJ;Contagem;MG;2025-07-27
+660;Juliana Batista Fonseca;PF;Salvador;BA;2024-07-28
+661;Carlos Ferreira Moreira;PF;Campinas;SP;2023-01-10
+662;Natália Carvalho Barbosa;PF;São Paulo;SP;2024-05-05
+663;Elaine Martins Dias;PF;Belo Horizonte;MG;2023-08-25
+664;Lucas Martins Freitas;PF;Uberlândia;MG;2024-07-03
+665;Eduardo Batista Dias;PF;Belo Horizonte;MG;2023-06-17
+666;Cristina Nascimento Pereira;PF;São Paulo;SP;2024-11-27
+667;Diego Martins Costa;PF;Belo Horizonte;MG;2024-07-31
+668;Patrícia Rodrigues Cardoso;PF;Salvador;BA;2023-01-27
+669;Beatriz Coelho Moura;PF;Belo Horizonte;MG;2023-02-22
+670;Cristina Oliveira Nunes;PF;Juiz de Fora;MG;2022-10-23
+671;Márcio Ferreira Batista;PF;Betim;MG;2024-12-18
+672;Patrícia Freitas Barbosa;PF;Rio de Janeiro;RJ;2021-01-07
+673;Beatriz Pereira Santos;PF;Juiz de Fora;MG;2025-09-17
+674;Márcio Freitas Souza;PF;Rio de Janeiro;RJ;2021-09-18
+675;Barbosa Farmácia Ltda;PJ;São Paulo;SP;2024-02-04
+676;Marcelo Freitas Silva;PF;Campinas;SP;2023-03-11
+677;Ricardo Resende Vieira;PF;Belo Horizonte;MG;2024-01-21
+678;Márcio Pereira Dias;PF;Belo Horizonte;MG;2023-11-10
+679;Elaine Almeida Moreira;PF;Campinas;SP;2025-01-28
+680;Gustavo Freitas Coelho;PF;Belo Horizonte;MG;2025-06-06
+681;Bianca Rodrigues Cardoso;PF;São Paulo;SP;2025-06-21
+682;Rodrigo Moreira Costa;PF;Contagem;MG;2025-05-14
+683;Letícia Teixeira Santos;PF;São Paulo;SP;2024-02-17
+684;Carvalho Logística;PJ;São Paulo;SP;2022-04-20
+685;Martins Assessoria;PJ;Rio de Janeiro;RJ;2022-11-24
+686;Campos Imobiliária;PJ;São Paulo;SP;2022-07-25
+687;Larissa Moura Martins;PF;São Paulo;SP;2025-09-08
+688;Sônia Carvalho Souza;PF;Brasília;DF;2024-06-26
+689;Diego Barbosa Cardoso;PF;São Paulo;SP;2021-10-02
+690;Diego Teixeira Mendes;PF;Rio de Janeiro;RJ;2024-06-15
+691;Ana Batista Barbosa;PF;São Paulo;SP;2021-08-25
+692;Camila Pereira Ferreira;PF;Belo Horizonte;MG;2023-05-02
+693;Renata Vieira Moreira;PF;Salvador;BA;2024-01-25
+694;Rodrigo Campos Azevedo;PF;Rio de Janeiro;RJ;2023-03-26
+695;Fábio Resende Souza;PF;Betim;MG;2022-11-12
+696;Lima Auto Peças EPP;PJ;Uberlândia;MG;2023-06-15
+697;Simone Ribeiro Souza;PF;Belo Horizonte;MG;2023-12-30
+698;Juliana Almeida Rocha;PF;Belo Horizonte;MG;2023-12-24
+699;Larissa Pinto Rodrigues;PF;Campinas;SP;2024-05-08
+700;Isabela Oliveira Coelho;PF;Brasília;DF;2024-10-12
+701;Sônia Moura Ribeiro;PF;Belo Horizonte;MG;2021-03-03
+702;Aline Moura Barbosa;PF;Brasília;DF;2025-05-05
+703;Letícia Silva Nascimento;PF;São Paulo;SP;2022-10-08
+704;Elaine Nascimento Costa;PF;Rio de Janeiro;RJ;2022-07-03
+705;Felipe Oliveira Resende;PF;Juiz de Fora;MG;2025-02-21
+706;Sérgio Araújo Souza;PF;Betim;MG;2023-01-24
+707;Ana Silva Nunes;PF;Belo Horizonte;MG;2023-11-20
+708;Batista Clínica Azevedo;PJ;Rio de Janeiro;RJ;2022-03-04
+709;Lucas Moura Dias;PF;São Paulo;SP;2024-05-16
+710;Diego Azevedo Machado;PF;Vitória;ES;2022-10-25
+711;Juliana Carvalho Nascimento Martins;PF;São Paulo;SP;2024-08-06
+712;Natália Araújo Ribeiro;PF;Betim;MG;2024-06-29
+713;Juliana Pinto Costa Santos;PF;Betim;MG;2022-07-17
+714;Leandro Oliveira Campos;PF;Salvador;BA;2023-05-16
+715;Larissa Pereira Santos;PF;Brasília;DF;2023-03-21
+716;Gustavo Souza Coelho;PF;São Paulo;SP;2023-03-21
+717;Tatiane Azevedo Nunes;PF;São Paulo;SP;2024-12-07
+718;Vieira Consultoria & Filhos;PJ;Belo Horizonte;MG;2025-06-12
+719;Leandro Monteiro Oliveira;PF;Campinas;SP;2023-09-19
+720;Luciana Souza Oliveira;PF;Rio de Janeiro;RJ;2024-06-16
+721;Barbosa Distribuidora Ltda;PJ;Juiz de Fora;MG;2025-02-22
+722;Costa Representações;PJ;Campinas;SP;2025-03-22
+723;Isabela Araújo Nascimento;PF;Belo Horizonte;MG;2023-07-16
+724;Beatriz Mendes Ribeiro;PF;São Paulo;SP;2021-03-22
+725;Walter Machado Martins;PF;Rio de Janeiro;RJ;2024-06-12
+726;Mariana Souza Martins;PF;Uberlândia;MG;2024-06-19
+727;Sérgio Pinto Resende;PF;Betim;MG;2023-02-07
+728;Ana Pereira Souza;PF;Rio de Janeiro;RJ;2024-06-18
+729;Leandro Rocha Batista;PF;Goiânia;GO;2025-02-10
+730;Otávio Nascimento Gomes;PF;Rio de Janeiro;RJ;2023-03-18
+731;Ana Pereira Freitas;PF;Goiânia;GO;2023-10-13
+732;Bruno Costa Rocha;PF;Betim;MG;2024-07-20
+733;Fábio Batista Martins;PF;Contagem;MG;2024-08-29
+734;Diego Fonseca Carvalho;PF;Rio de Janeiro;RJ;2023-02-20
+735;Ferreira Mercado & Filhos;PJ;Contagem;MG;2024-11-09
+736;Ana Nunes Azevedo;PF;São Paulo;SP;2024-10-31
+737;Isabela Dias Resende;PF;Contagem;MG;2025-10-26
+738;Larissa Pinto Oliveira;PF;Juiz de Fora;MG;2022-07-25
+739;Vanessa Carvalho Dias;PF;Salvador;BA;2023-05-22
+740;Luciana Nunes Vieira;PF;Uberlândia;MG;2025-03-28
+741;Beatriz Gomes Gomes;PF;Goiânia;GO;2022-06-08
+742;Teixeira Transportes Ltda;PJ;Campinas;SP;2023-01-18
+743;Natália Azevedo Teixeira;PF;Rio de Janeiro;RJ;2025-11-07
+744;Gustavo Pinto Nunes;PF;Betim;MG;2024-05-06
+745;Lima Contabilidade EPP;PJ;Belo Horizonte;MG;2021-12-25
+746;Mendes Papelaria;PJ;Belo Horizonte;MG;2025-10-13
+747;Sérgio Santos Machado;PF;São Paulo;SP;2023-03-30
+748;Silva Escola;PJ;São Paulo;SP;2025-05-27
+749;Monteiro Logística;PJ;Contagem;MG;2023-04-15
+750;Natália Campos Azevedo;PF;Belo Horizonte;MG;2021-12-19
+751;Oliveira Odontologia EPP;PJ;Goiânia;GO;2024-10-24
+752;Ricardo Machado Moura;PF;São Paulo;SP;2022-05-21
+753;André Lima Santos;PF;Belo Horizonte;MG;2024-03-23
+754;Isabela Santos Teixeira;PF;Belo Horizonte;MG;2025-10-01
+755;Renata Oliveira Campos;PF;São Paulo;SP;2022-12-09
+756;Vinícius Carvalho Moura;PF;Juiz de Fora;MG;2023-08-15
+757;João Moreira Coelho;PF;Brasília;DF;2025-10-10
+758;Coelho Engenharia;PJ;Juiz de Fora;MG;2024-07-29
+759;Rocha Mercado;PJ;Belo Horizonte;MG;2023-05-29
+760;Priscila Teixeira Campos;PF;Brasília;DF;2024-09-02
+761;Teixeira Academia;PJ;Campinas;SP;2023-06-16
+762;Ricardo Moura Barbosa;PF;Campinas;SP;2022-06-18
+763;Mariana Rocha Nunes;PF;Betim;MG;2023-10-24
+764;Dias Clínica EPP;PJ;Belo Horizonte;MG;2025-04-23
+765;Felipe Pinto Costa;PF;Vitória;ES;2025-08-07
+766;João Martins Machado;PF;Betim;MG;2024-05-26
+767;Henrique Fonseca Nascimento;PF;São Paulo;SP;2025-07-18
+768;Moura Restaurante;PJ;Contagem;MG;2025-05-12
+769;Natália Monteiro Nunes;PF;Juiz de Fora;MG;2022-11-04
+770;Paulo Dias Campos;PF;Brasília;DF;2023-03-08
+771;Teixeira Engenharia EPP Moreira;PJ;Salvador;BA;2024-11-06
+772;Walter Rocha Oliveira;PF;Contagem;MG;2022-07-07
+773;João Gomes Oliveira;PF;Vitória;ES;2025-10-06
+774;Gomes Construtora;PJ;Contagem;MG;2023-03-04
+775;Cristina Azevedo Moreira;PF;São Paulo;SP;2025-10-20
+776;Márcio Lima Vieira;PF;Contagem;MG;2024-08-24
+777;Fernanda Silva Moreira;PF;São Paulo;SP;2022-06-17
+778;Carolina Santos Costa;PF;Campinas;SP;2024-10-22
+779;Rafael Azevedo Fonseca;PF;Belo Horizonte;MG;2021-05-08
+780;Elaine Nunes Batista;PF;Belo Horizonte;MG;2023-12-07
+781;Lima Distribuidora & Filhos;PJ;Belo Horizonte;MG;2025-02-03
+782;Marcelo Vieira Oliveira;PF;Belo Horizonte;MG;2024-06-19
+783;Márcio Campos Pereira;PF;Belo Horizonte;MG;2022-12-29
+784;João Batista Moura;PF;Rio de Janeiro;RJ;2023-04-13
+785;Renata Nunes Oliveira;PF;Contagem;MG;2024-04-17
+786;Carvalho Academia EPP;PJ;São Paulo;SP;2025-03-29
+787;Paulo Campos Lima;PF;Uberlândia;MG;2024-11-03
+788;Otávio Pereira Martins;PF;Rio de Janeiro;RJ;2023-04-18
+789;Juliana Azevedo Teixeira;PF;Betim;MG;2023-10-09
+790;Fábio Pinto Araújo;PF;Belo Horizonte;MG;2025-10-29
+791;Henrique Almeida Lima;PF;São Paulo;SP;2023-04-29
+792;Elaine Moreira Fonseca;PF;São Paulo;SP;2022-02-14
+793;Tatiane Moreira Pinto;PF;Belo Horizonte;MG;2024-10-04
+794;Isabela Rocha Almeida;PF;Belo Horizonte;MG;2025-03-08
+795;Lucas Costa Barbosa;PF;Belo Horizonte;MG;2024-12-01
+796;Carvalho Contabilidade ME;PJ;Vitória;ES;2025-02-27
+797;Eduardo Moura Oliveira;PF;Belo Horizonte;MG;2024-01-09
+798;Henrique Cardoso Pinto;PF;Belo Horizonte;MG;2024-10-28
+799;Patrícia Barbosa Carvalho;PF;Brasília;DF;2025-08-25
+800;Mariana Azevedo Batista;PF;São Paulo;SP;2023-03-21
+801;Moura Advocacia;PJ;Salvador;BA;2021-10-28
+802;Felipe Azevedo Freitas;PF;Rio de Janeiro;RJ;2025-03-08
+803;Larissa Campos Moreira;PF;Uberlândia;MG;2024-12-31
+804;Márcio Azevedo Nascimento;PF;Brasília;DF;2025-02-22
+805;Vinícius Cardoso Fonseca;PF;Goiânia;GO;2025-06-02
+806;Bianca Campos Dias;PF;Uberlândia;MG;2023-05-25
+807;Márcio Oliveira Fonseca;PF;Brasília;DF;2024-03-21
+808;Diego Gomes Barbosa;PF;Brasília;DF;2024-11-23
+809;Isabela Cardoso Santos;PF;Belo Horizonte;MG;2023-05-10
+810;Vinícius Souza Batista;PF;Vitória;ES;2023-03-01
+811;Carolina Monteiro Batista;PF;Goiânia;GO;2025-07-13
+812;Larissa Nascimento Oliveira;PF;Brasília;DF;2024-05-14
+813;Marcelo Cardoso Nunes;PF;Brasília;DF;2024-08-10
+814;Natália Barbosa Moura;PF;Contagem;MG;2024-09-29
+815;Almeida Engenharia ME;PJ;São Paulo;SP;2024-12-18
+816;Bianca Costa Nascimento;PF;Goiânia;GO;2021-06-23
+817;Gustavo Moura Mendes;PF;Rio de Janeiro;RJ;2023-07-25
+818;Bruno Santos Azevedo;PF;São Paulo;SP;2024-02-19
+819;Henrique Rocha Nunes;PF;Salvador;BA;2024-06-06
+820;Gustavo Dias Azevedo;PF;Belo Horizonte;MG;2025-10-15
+821;Lucas Carvalho Santos;PF;Juiz de Fora;MG;2022-09-30
+822;Marcelo Coelho Azevedo;PF;São Paulo;SP;2021-04-09
+823;Lucas Machado Lima;PF;Belo Horizonte;MG;2025-02-04
+824;Moura Imobiliária Ltda;PJ;Belo Horizonte;MG;2025-08-30
+825;Nascimento Agência ME;PJ;Rio de Janeiro;RJ;2023-08-21
+826;Camila Oliveira Resende;PF;Juiz de Fora;MG;2025-08-31
+827;Lucas Ferreira Carvalho;PF;Salvador;BA;2021-08-04
+828;Rodrigues Imobiliária;PJ;São Paulo;SP;2023-12-17
+829;Ricardo Santos Barbosa;PF;Contagem;MG;2022-07-10
+830;Renata Santos Coelho;PF;São Paulo;SP;2024-04-05
+831;Renata Vieira Nascimento;PF;São Paulo;SP;2022-09-01
+832;Cristina Araújo Ribeiro;PF;Belo Horizonte;MG;2025-07-31
+833;Ribeiro Transportes EPP;PJ;São Paulo;SP;2023-02-05
+834;Fábio Resende Teixeira;PF;Uberlândia;MG;2021-02-10
+835;Rocha Farmácia EPP;PJ;Rio de Janeiro;RJ;2024-05-20
+836;Carolina Rodrigues Silva;PF;Belo Horizonte;MG;2025-04-17
+837;Tatiane Freitas Teixeira;PF;São Paulo;SP;2023-08-31
+838;Felipe Rocha Carvalho;PF;Juiz de Fora;MG;2025-04-15
+839;Simone Costa Resende;PF;Rio de Janeiro;RJ;2025-03-21
+840;Fonseca Transportes;PJ;São Paulo;SP;2024-01-20
+841;Alexandre Martins Batista;PF;Campinas;SP;2025-01-08
+842;Vinícius Santos Ribeiro;PF;São Paulo;SP;2025-05-11
+843;Marcelo Rodrigues Ferreira;PF;Betim;MG;2025-09-26
+844;Rafael Oliveira Silva;PF;Contagem;MG;2024-05-03
+845;Patrícia Araújo Teixeira;PF;Juiz de Fora;MG;2025-02-09
+846;Camila Fonseca Cardoso;PF;São Paulo;SP;2023-08-28
+847;Felipe Rodrigues Rodrigues;PF;Rio de Janeiro;RJ;2024-06-07
+848;Fernanda Moreira Rodrigues;PF;Belo Horizonte;MG;2024-04-26
+849;Rafael Carvalho Moura;PF;Belo Horizonte;MG;2023-03-03
+850;Pereira Logística;PJ;Belo Horizonte;MG;2024-02-24
+851;Dias Auto Peças ME;PJ;Belo Horizonte;MG;2021-11-16
+852;Thiago Ribeiro Nascimento;PF;Belo Horizonte;MG;2025-02-28
+853;Ricardo Souza Resende;PF;Belo Horizonte;MG;2024-09-16
+854;Cristina Gomes Silva;PF;São Paulo;SP;2021-05-11
+855;Juliana Dias Pinto;PF;Rio de Janeiro;RJ;2024-06-28
+856;Vanessa Machado Gomes;PF;Uberlândia;MG;2021-04-28
+857;Azevedo Engenharia ME;PJ;Campinas;SP;2022-06-11
+858;Bianca Santos Rodrigues;PF;Rio de Janeiro;RJ;2025-07-22
+859;Tatiane Batista Monteiro;PF;Brasília;DF;2024-01-04
+860;Thiago Ferreira Almeida;PF;Belo Horizonte;MG;2021-11-21
+861;Natália Ribeiro Lima;PF;Goiânia;GO;2021-03-23
+862;Rafael Araújo Carvalho;PF;Belo Horizonte;MG;2024-04-25
+863;Thiago Cardoso Mendes;PF;Betim;MG;2021-02-15
+864;Bruno Pinto Costa;PF;Contagem;MG;2025-09-02
+865;Rafael Barbosa Moreira;PF;Belo Horizonte;MG;2025-08-12
+866;Vieira Transportes & Filhos;PJ;Contagem;MG;2021-02-27
+867;Henrique Coelho Batista;PF;Uberlândia;MG;2022-08-23
+868;Vinícius Pinto Costa;PF;Salvador;BA;2022-03-02
+869;Rafael Silva Monteiro;PF;Goiânia;GO;2025-02-09
+870;Araújo Restaurante;PJ;São Paulo;SP;2024-08-01
+871;Campos Clínica;PJ;Rio de Janeiro;RJ;2025-05-09
+872;Otávio Mendes Coelho;PF;Rio de Janeiro;RJ;2023-03-21
+873;Isabela Cardoso Pinto;PF;Contagem;MG;2022-07-04
+874;João Santos Costa;PF;São Paulo;SP;2025-08-17
+875;Dias Logística EPP;PJ;Campinas;SP;2022-05-03
+876;Beatriz Campos Rocha;PF;São Paulo;SP;2023-12-29
+877;Carvalho Mercado Ltda;PJ;Contagem;MG;2025-05-17
+878;Rodrigo Almeida Dias Machado;PF;Salvador;BA;2025-10-15
+879;Resende Assessoria & Filhos;PJ;Rio de Janeiro;RJ;2024-05-21
+880;Eduardo Nascimento Carvalho;PF;Rio de Janeiro;RJ;2023-11-22
+881;Natália Martins Fonseca;PF;Uberlândia;MG;2022-04-19
+882;Azevedo Restaurante Ltda;PJ;Uberlândia;MG;2021-05-23
+883;Vinícius Lima Batista;PF;Belo Horizonte;MG;2023-05-05
+884;Ana Resende Martins;PF;Rio de Janeiro;RJ;2024-07-28
+885;Coelho Papelaria;PJ;São Paulo;SP;2025-01-19
+886;Thiago Rodrigues Mendes;PF;Belo Horizonte;MG;2024-12-11
+887;Mariana Freitas Cardoso;PF;Vitória;ES;2024-02-01
+888;Aline Cardoso Batista;PF;Uberlândia;MG;2025-06-25
+889;Vanessa Mendes Ribeiro;PF;Vitória;ES;2023-07-16
+890;Letícia Monteiro Silva;PF;Belo Horizonte;MG;2023-10-14
+891;Martins Escola EPP;PJ;Belo Horizonte;MG;2025-01-15
+892;João Lima Ferreira;PF;Contagem;MG;2025-02-06
+893;Carlos Silva Almeida;PF;Brasília;DF;2024-05-27
+894;Bianca Carvalho Nunes;PF;Rio de Janeiro;RJ;2022-12-24
+895;Alexandre Oliveira Machado;PF;São Paulo;SP;2023-06-15
+896;Larissa Moreira Lima;PF;Uberlândia;MG;2024-12-03
+897;Tatiane Gomes Costa;PF;Brasília;DF;2024-03-26
+898;Vinícius Nascimento Santos;PF;Contagem;MG;2024-04-13
+899;Diego Souza Moreira;PF;Contagem;MG;2023-10-03
+900;Patrícia Souza Nascimento;PF;Rio de Janeiro;RJ;2024-01-18
+901;Rafael Nunes Azevedo;PF;São Paulo;SP;2025-03-07
+902;Thiago Freitas Batista;PF;Belo Horizonte;MG;2024-05-21
+903;Pinto Representações & Filhos Monteiro;PJ;Rio de Janeiro;RJ;2024-09-16
+904;Ana Almeida Pereira;PF;Juiz de Fora;MG;2025-11-13
+905;Luciana Resende Gomes;PF;Goiânia;GO;2023-06-27
+906;Paulo Freitas Rodrigues;PF;Juiz de Fora;MG;2023-05-21
+907;Leandro Teixeira Moreira;PF;Contagem;MG;2021-03-02
+908;Beatriz Santos Nascimento;PF;Brasília;DF;2023-03-17
+909;Patrícia Fonseca Nunes;PF;Vitória;ES;2024-09-09
+910;Isabela Coelho Lima;PF;Contagem;MG;2024-07-28
+911;Bianca Dias Rodrigues;PF;Belo Horizonte;MG;2025-06-02
+912;Fernanda Pereira Moreira;PF;Campinas;SP;2023-01-16
+913;Aline Souza Freitas;PF;Belo Horizonte;MG;2024-10-19
+914;Leandro Moura Moreira;PF;Juiz de Fora;MG;2025-09-15
+915;Rodrigo Moreira Coelho;PF;Salvador;BA;2025-08-30
+916;João Coelho Resende;PF;Vitória;ES;2022-12-25
+917;Elaine Monteiro Pinto;PF;São Paulo;SP;2021-08-12
+918;Juliana Azevedo Vieira;PF;Juiz de Fora;MG;2022-12-19
+919;Gustavo Carvalho Vieira;PF;Contagem;MG;2023-04-12
+920;Elaine Barbosa Moreira;PF;Belo Horizonte;MG;2025-06-28
+921;Marcelo Campos Campos;PF;Belo Horizonte;MG;2023-02-17
+922;Otávio Coelho Araújo;PF;São Paulo;SP;2025-04-12
+923;Gustavo Campos Batista;PF;Belo Horizonte;MG;2025-02-19
+924;Alexandre Souza Batista;PF;Uberlândia;MG;2023-12-25
+925;Mariana Freitas Dias;PF;Juiz de Fora;MG;2024-09-28
+926;Vinícius Lima Carvalho;PF;Rio de Janeiro;RJ;2021-03-15
+927;Vinícius Lima Rodrigues;PF;Rio de Janeiro;RJ;2025-04-01
+928;Natália Cardoso Lima;PF;Rio de Janeiro;RJ;2023-12-24
+929;Patrícia Teixeira Resende;PF;São Paulo;SP;2024-09-18
+930;Diego Campos Nunes;PF;Belo Horizonte;MG;2022-09-06
+931;Bruno Cardoso Resende;PF;São Paulo;SP;2025-10-18
+932;Juliana Machado Rocha;PF;Belo Horizonte;MG;2024-04-20
+933;Débora Rocha Araújo;PF;Belo Horizonte;MG;2023-02-12
+934;Campos Auto Peças & Filhos;PJ;Rio de Janeiro;RJ;2024-02-11
+935;Gustavo Dias Azevedo Pinto;PF;Juiz de Fora;MG;2022-05-20
+936;Bruno Carvalho Mendes;PF;Rio de Janeiro;RJ;2024-02-16
+937;Ana Batista Gomes;PF;Betim;MG;2022-08-11
+938;Priscila Oliveira Souza;PF;Salvador;BA;2024-12-07
+939;Felipe Pinto Gomes;PF;Brasília;DF;2025-05-01
+940;Moura Representações;PJ;Betim;MG;2021-09-16
+941;Fábio Rodrigues Ribeiro;PF;Goiânia;GO;2025-01-31
+942;Vinícius Fonseca Oliveira;PF;Vitória;ES;2024-05-30
+943;Beatriz Rocha Nascimento;PF;São Paulo;SP;2021-12-08
+944;Lucas Moura Monteiro;PF;Rio de Janeiro;RJ;2022-09-14
+945;Priscila Dias Silva;PF;Rio de Janeiro;RJ;2024-06-15
+946;Bruno Santos Campos;PF;Betim;MG;2024-01-17
+947;João Barbosa Nascimento;PF;São Paulo;SP;2025-04-01
+948;Bruno Nunes Freitas Resende;PF;Contagem;MG;2023-12-23
+949;Resende Mercado;PJ;Belo Horizonte;MG;2022-08-19
+950;Martins Logística Ltda;PJ;Belo Horizonte;MG;2022-12-18
+951;Ana Martins Batista;PF;Brasília;DF;2025-01-28
+952;Patrícia Moura Moreira Vieira;PF;Brasília;DF;2024-02-02
+953;Vinícius Nascimento Gomes;PF;São Paulo;SP;2025-03-22
+954;Beatriz Fonseca Batista;PF;Uberlândia;MG;2024-02-21
+955;Nascimento Imobiliária Ltda;PJ;Campinas;SP;2022-09-21
+956;Eduardo Martins Nascimento;PF;Belo Horizonte;MG;2025-11-02
+957;Resende Consultoria Ltda Rodrigues;PJ;São Paulo;SP;2022-02-24
+958;Cristina Pinto Almeida;PF;Vitória;ES;2023-04-20
+959;Larissa Nunes Fonseca;PF;Belo Horizonte;MG;2025-10-09
+960;Simone Martins Teixeira;PF;Goiânia;GO;2022-10-17
+961;Vinícius Teixeira Rodrigues;PF;Contagem;MG;2021-11-28
+962;Monteiro Mercado;PJ;Campinas;SP;2021-06-26
+963;Camila Barbosa Rodrigues;PF;Betim;MG;2023-08-03
+964;Camila Almeida Lima;PF;Belo Horizonte;MG;2024-04-03
+965;Santos Distribuidora & Filhos;PJ;Juiz de Fora;MG;2022-11-14
+966;Nunes Studio & Filhos;PJ;Uberlândia;MG;2025-01-19
+967;Cristina Dias Cardoso;PF;Brasília;DF;2022-09-22
+968;Coelho Transportes Ltda;PJ;Brasília;DF;2021-07-04
+969;Pinto Farmácia;PJ;São Paulo;SP;2022-05-22
+970;Campos Escola Ltda;PJ;Contagem;MG;2024-07-14
+971;Vinícius Nunes Pereira;PF;Vitória;ES;2022-12-03
+972;Beatriz Moreira Mendes;PF;São Paulo;SP;2023-12-11
+973;Cristina Souza Teixeira Rodrigues;PF;São Paulo;SP;2021-10-19
+974;Juliana Ribeiro Ribeiro;PF;São Paulo;SP;2023-02-04
+975;André Nascimento Pinto;PF;Belo Horizonte;MG;2024-04-28
+976;Sérgio Ribeiro Campos;PF;Belo Horizonte;MG;2023-01-26
+977;Bruno Nunes Moreira;PF;Rio de Janeiro;RJ;2023-07-25
+978;Martins Logística;PJ;Goiânia;GO;2025-02-27
+979;Gustavo Carvalho Souza;PF;São Paulo;SP;2024-12-22
+980;Elaine Lima Ferreira;PF;São Paulo;SP;2021-03-18
+981;Eduardo Machado Fonseca;PF;Belo Horizonte;MG;2023-03-09
+982;Vinícius Cardoso Moreira;PF;Uberlândia;MG;2025-02-27
+983;Larissa Gomes Silva;PF;São Paulo;SP;2023-02-27
+984;Vanessa Rocha Barbosa;PF;Contagem;MG;2025-08-07
+985;Letícia Batista Mendes;PF;Belo Horizonte;MG;2024-08-21
+986;Alexandre Santos Souza;PF;Uberlândia;MG;2022-04-20
+987;Cristina Oliveira Barbosa;PF;Belo Horizonte;MG;2024-06-12
+988;André Araújo Nunes;PF;Juiz de Fora;MG;2022-05-18
+989;Rodrigo Fonseca Vieira;PF;Campinas;SP;2024-05-07
+990;Campos Consultoria;PJ;Belo Horizonte;MG;2022-08-05
+991;Cardoso Escola;PJ;Vitória;ES;2023-01-17
+992;Ferreira Papelaria;PJ;São Paulo;SP;2022-09-22
+993;Paulo Fonseca Almeida;PF;Belo Horizonte;MG;2024-03-06
+994;Carolina Cardoso Resende;PF;Belo Horizonte;MG;2021-08-13
+995;Larissa Vieira Nunes;PF;Brasília;DF;2024-11-03
+996;André Azevedo Nunes;PF;São Paulo;SP;2025-10-25
+997;Rodrigues Distribuidora EPP;PJ;Campinas;SP;2021-04-12
+998;Carolina Mendes Oliveira;PF;Juiz de Fora;MG;2022-05-20
+999;Débora Fonseca Moreira;PF;Rio de Janeiro;RJ;2021-09-27
+1000;Fábio Nascimento Moura;PF;Rio de Janeiro;RJ;2025-10-30
+1001;Rafael Rodrigues Martins;PF;Belo Horizonte;MG;2024-07-23
+1002;Vinícius Rocha Lima;PF;Belo Horizonte;MG;2024-02-19
+1003;Beatriz Freitas Nunes;PF;São Paulo;SP;2021-01-20
+1004;Campos Logística;PJ;Vitória;ES;2023-06-16
+1005;Paulo Pinto Nunes;PF;Uberlândia;MG;2025-11-15
+1006;Azevedo Agência EPP;PJ;Juiz de Fora;MG;2025-10-05
+1007;Mariana Rocha Rodrigues;PF;Belo Horizonte;MG;2024-09-26
+1008;Thiago Vieira Teixeira;PF;Contagem;MG;2024-04-02
+1009;Walter Moreira Moreira;PF;Salvador;BA;2025-04-13
+1010;Gomes Transportes;PJ;Rio de Janeiro;RJ;2022-09-28
+1011;Henrique Silva Santos;PF;São Paulo;SP;2023-06-24
+1012;Costa Construtora Ltda;PJ;Belo Horizonte;MG;2022-07-12
+1013;Bianca Lima Nascimento;PF;Belo Horizonte;MG;2022-12-05
+1014;Eduardo Azevedo Pereira;PF;Belo Horizonte;MG;2025-04-22
+1015;Bianca Gomes Teixeira;PF;Uberlândia;MG;2024-04-01
+1016;Leandro Monteiro Ribeiro;PF;Belo Horizonte;MG;2024-07-16
+1017;Lucas Rocha Martins;PF;São Paulo;SP;2022-08-22
+1018;Machado Distribuidora EPP;PJ;São Paulo;SP;2024-05-20
+1019;Mariana Dias Azevedo;PF;Contagem;MG;2023-12-03
+1020;Isabela Fonseca Machado;PF;Belo Horizonte;MG;2023-06-03
+1021;Simone Resende Freitas;PF;São Paulo;SP;2025-02-05
+1022;Camila Mendes Dias;PF;Betim;MG;2023-08-13
+1023;Henrique Nascimento Coelho;PF;Betim;MG;2023-08-06
+1024;Elaine Dias Teixeira;PF;Belo Horizonte;MG;2025-04-26
+1025;Moreira Transportes Almeida;PJ;Juiz de Fora;MG;2023-12-09
+1026;Ana Ribeiro Fonseca;PF;Belo Horizonte;MG;2022-05-08
+1027;Sônia Freitas Gomes;PF;Brasília;DF;2024-08-09
+1028;Otávio Pinto Pinto;PF;Campinas;SP;2025-04-17
+1029;Thiago Dias Azevedo;PF;Salvador;BA;2025-07-26
+1030;Dias Distribuidora;PJ;São Paulo;SP;2023-04-17
+1031;Resende Clínica Ltda;PJ;Rio de Janeiro;RJ;2023-02-18
+1032;Freitas Imobiliária EPP;PJ;Uberlândia;MG;2024-03-05
+1033;Alexandre Mendes Martins;PF;Brasília;DF;2025-06-26
+1034;Mariana Ferreira Freitas;PF;Goiânia;GO;2021-09-24
+1035;Otávio Mendes Costa;PF;Uberlândia;MG;2024-08-02
+1036;Fernanda Campos Ferreira;PF;Belo Horizonte;MG;2021-09-05
+1037;Santos Odontologia EPP;PJ;Rio de Janeiro;RJ;2024-01-14
+1038;Bruno Araújo Cardoso;PF;Betim;MG;2025-11-02
+1039;Batista Transportes Ltda;PJ;Rio de Janeiro;RJ;2022-11-26
+1040;Almeida Auto Peças;PJ;Juiz de Fora;MG;2022-07-12
+1041;Lucas Oliveira Resende;PF;São Paulo;SP;2023-02-06
+1042;Gustavo Machado Rodrigues;PF;Salvador;BA;2025-07-29
+1043;Vanessa Nunes Mendes;PF;Salvador;BA;2023-02-01
+1044;Cardoso Logística & Filhos;PJ;Belo Horizonte;MG;2024-12-17
+1045;Sônia Cardoso Oliveira;PF;Rio de Janeiro;RJ;2024-06-13
+1046;Otávio Barbosa Moreira;PF;Campinas;SP;2022-09-20
+1047;Cristina Carvalho Moreira;PF;Juiz de Fora;MG;2022-02-04
+1048;Fernanda Teixeira Ferreira;PF;Betim;MG;2022-11-21
+1049;Carolina Oliveira Costa;PF;Salvador;BA;2021-02-15
+1050;Rodrigo Nascimento Lima;PF;São Paulo;SP;2024-08-05
+1051;João Oliveira Campos;PF;Salvador;BA;2023-07-22
+1052;Camila Lima Rocha;PF;Belo Horizonte;MG;2021-07-09
+1053;Vinícius Souza Freitas;PF;Vitória;ES;2023-06-07
+1054;Vanessa Almeida Machado;PF;Goiânia;GO;2024-09-06
+1055;Ana Barbosa Cardoso;PF;Belo Horizonte;MG;2023-02-18
+1056;Rafael Moura Coelho;PF;Campinas;SP;2025-01-13
+1057;Barbosa Representações EPP;PJ;Brasília;DF;2025-01-23
+1058;Juliana Azevedo Rocha;PF;Belo Horizonte;MG;2023-11-19
+1059;Coelho Advocacia & Filhos;PJ;Uberlândia;MG;2025-09-06
+1060;Natália Mendes Machado;PF;Contagem;MG;2024-09-30
+1061;Renata Moreira Almeida;PF;Vitória;ES;2021-07-22
+1062;Costa Restaurante;PJ;Belo Horizonte;MG;2025-06-06
+1063;Batista Mercado EPP;PJ;Vitória;ES;2021-12-03
+1064;Mariana Vieira Teixeira;PF;Belo Horizonte;MG;2024-09-07
+1065;Souza Auto Peças;PJ;São Paulo;SP;2021-10-14
+1066;Fernanda Vieira Azevedo;PF;Contagem;MG;2024-09-29
+1067;André Moreira Nascimento;PF;Belo Horizonte;MG;2025-07-13
+1068;Otávio Lima Rocha;PF;Juiz de Fora;MG;2023-08-04
+1069;João Lima Dias;PF;Rio de Janeiro;RJ;2025-08-31
+1070;Ferreira Auto Peças & Filhos;PJ;Juiz de Fora;MG;2025-10-04
+1071;Bianca Gomes Carvalho;PF;Rio de Janeiro;RJ;2022-04-17
+1072;Almeida Clínica & Filhos;PJ;Belo Horizonte;MG;2023-06-01
+1073;João Ribeiro Cardoso;PF;Betim;MG;2022-06-16
+1074;André Gomes Coelho;PF;Rio de Janeiro;RJ;2025-01-14
+1075;Juliana Vieira Araújo;PF;Campinas;SP;2024-09-27
+1076;Eduardo Nascimento Ferreira;PF;São Paulo;SP;2023-08-08
+1077;Gustavo Rodrigues Ribeiro;PF;Campinas;SP;2023-07-06
+1078;Letícia Pereira Moura;PF;Campinas;SP;2025-11-06
+1079;Renata Araújo Pereira;PF;São Paulo;SP;2023-01-31
+1080;Patrícia Nascimento Campos;PF;São Paulo;SP;2025-05-25
+1081;Carolina Moura Martins;PF;Rio de Janeiro;RJ;2021-04-03
+1082;André Moreira Machado;PF;Uberlândia;MG;2023-08-16
+1083;André Azevedo Freitas;PF;Belo Horizonte;MG;2025-10-27
+1084;Alexandre Gomes Rocha;PF;Campinas;SP;2025-01-30
+1085;Renata Dias Gomes;PF;Rio de Janeiro;RJ;2023-09-26
+1086;Paulo Carvalho Santos;PF;Betim;MG;2022-05-18
+1087;Márcio Souza Costa;PF;São Paulo;SP;2024-10-21
+1088;Vinícius Almeida Ferreira;PF;Belo Horizonte;MG;2023-06-06
+1089;Bianca Azevedo Martins;PF;Brasília;DF;2023-12-17
+1090;Mariana Oliveira Rocha;PF;São Paulo;SP;2025-08-08
+1091;Carlos Machado Oliveira;PF;Juiz de Fora;MG;2025-10-26
+1092;Diego Nascimento Teixeira;PF;Belo Horizonte;MG;2022-03-30
+1093;Rocha Odontologia Ltda;PJ;São Paulo;SP;2024-02-06
+1094;Luciana Cardoso Nascimento;PF;Belo Horizonte;MG;2025-08-06
+1095;Juliana Souza Pinto;PF;Campinas;SP;2025-05-28
+1096;Fernanda Azevedo Moura;PF;São Paulo;SP;2025-05-30
+1097;Beatriz Santos Almeida;PF;Campinas;SP;2024-10-29
+1098;Patrícia Gomes Coelho;PF;Salvador;BA;2024-09-04
+1099;Ferreira Distribuidora;PJ;Belo Horizonte;MG;2023-11-20
+1100;Renata Resende Freitas;PF;Rio de Janeiro;RJ;2022-03-08
+1101;Natália Pereira Souza;PF;Campinas;SP;2025-01-10
+1102;Juliana Batista Teixeira;PF;Campinas;SP;2025-07-03
+1103;Vinícius Araújo Nascimento;PF;Contagem;MG;2024-04-08
+1104;Isabela Almeida Lima;PF;Campinas;SP;2023-01-17
+1105;Walter Fonseca Santos;PF;Campinas;SP;2025-08-30
+1106;Letícia Batista Resende;PF;São Paulo;SP;2023-12-22
+1107;Lima Escola Ltda;PJ;São Paulo;SP;2022-12-28
+1108;Patrícia Carvalho Oliveira;PF;São Paulo;SP;2022-05-18
+1109;Natália Nascimento Nunes;PF;Juiz de Fora;MG;2024-03-22
+1110;João Santos Dias;PF;Juiz de Fora;MG;2025-08-15
+1111;Patrícia Oliveira Teixeira Barbosa;PF;Rio de Janeiro;RJ;2024-06-23
+1112;Paulo Mendes Pinto;PF;São Paulo;SP;2021-08-25
+1113;Leandro Monteiro Mendes;PF;São Paulo;SP;2021-11-08
+1114;Juliana Freitas Vieira;PF;São Paulo;SP;2021-01-24
+1115;Larissa Araújo Vieira;PF;Rio de Janeiro;RJ;2021-06-10
+1116;Sônia Resende Carvalho;PF;Rio de Janeiro;RJ;2025-09-13
+1117;Tatiane Coelho Pereira;PF;Salvador;BA;2021-09-26
+1118;Bianca Oliveira Vieira;PF;São Paulo;SP;2024-01-27
+1119;Rafael Pereira Lima;PF;Contagem;MG;2025-11-10
+1120;Renata Resende Teixeira;PF;Contagem;MG;2025-08-23
+1121;Ana Lima Barbosa;PF;Rio de Janeiro;RJ;2022-07-09
+1122;Vanessa Batista Mendes;PF;Uberlândia;MG;2023-04-18
+1123;Carolina Moreira Resende;PF;São Paulo;SP;2021-06-07
+1124;Camila Pereira Rodrigues;PF;Belo Horizonte;MG;2023-10-30
+1125;Silva Auto Peças;PJ;Vitória;ES;2021-07-24
+1126;Otávio Coelho Carvalho;PF;Belo Horizonte;MG;2023-05-10
+1127;Rodrigues Imobiliária Costa;PJ;São Paulo;SP;2024-09-09
+1128;Otávio Carvalho Pinto;PF;Juiz de Fora;MG;2024-06-24
+1129;Letícia Batista Ribeiro;PF;São Paulo;SP;2025-05-31
+1130;Carolina Monteiro Nascimento;PF;São Paulo;SP;2024-08-30
+1131;Juliana Oliveira Resende;PF;Belo Horizonte;MG;2025-03-02
+1132;Martins Construtora ME;PJ;Rio de Janeiro;RJ;2025-04-16
+1133;Eduardo Fonseca Pereira;PF;Contagem;MG;2025-03-25
+1134;Carvalho Auto Peças Ltda;PJ;Campinas;SP;2025-08-05
+1135;Leandro Santos Araújo;PF;Brasília;DF;2021-07-19
+1136;Rodrigues Studio & Filhos;PJ;Brasília;DF;2024-04-23
+1137;Alexandre Cardoso Teixeira;PF;Salvador;BA;2023-07-03
+1138;Vanessa Silva Lima;PF;Juiz de Fora;MG;2021-07-18
+1139;Vanessa Gomes Azevedo;PF;Uberlândia;MG;2025-11-16
+1140;Felipe Vieira Lima;PF;Uberlândia;MG;2021-05-20
+1141;Barbosa Logística ME;PJ;Belo Horizonte;MG;2024-05-01
+1142;Moreira Engenharia & Filhos;PJ;Brasília;DF;2025-04-21
+1143;Walter Rocha Almeida;PF;Campinas;SP;2025-11-13
+1144;Fonseca Auto Peças EPP;PJ;Contagem;MG;2023-02-21
+1145;Paulo Resende Moura;PF;Contagem;MG;2024-12-26
+1146;Mariana Teixeira Ribeiro;PF;Brasília;DF;2023-02-18
+1147;Alexandre Monteiro Coelho;PF;Campinas;SP;2025-11-15
+1148;Alexandre Monteiro Machado;PF;Campinas;SP;2023-08-04
+1149;Nascimento Assessoria ME;PJ;Belo Horizonte;MG;2022-12-25
+1150;Juliana Nascimento Pereira;PF;Rio de Janeiro;RJ;2025-05-07
+1151;Débora Souza Nunes;PF;Uberlândia;MG;2023-02-17
+1152;Sônia Ferreira Rocha;PF;São Paulo;SP;2021-04-09
+1153;Henrique Silva Teixeira;PF;Belo Horizonte;MG;2025-01-28
+1154;Sérgio Gomes Barbosa;PF;São Paulo;SP;2024-01-31
+1155;Mendes Mercado;PJ;São Paulo;SP;2022-08-04
+1156;Ana Dias Moreira;PF;Rio de Janeiro;RJ;2021-03-09
+1157;Patrícia Azevedo Rocha;PF;Uberlândia;MG;2024-05-05
+1158;Rodrigo Freitas Lima;PF;São Paulo;SP;2023-03-22
+1159;Vinícius Lima Araújo;PF;Belo Horizonte;MG;2024-05-08
+1160;Isabela Batista Azevedo;PF;Vitória;ES;2023-03-08
+1161;Camila Batista Machado;PF;Uberlândia;MG;2024-03-14
+1162;Débora Vieira Pinto;PF;São Paulo;SP;2023-04-26
+1163;Elaine Cardoso Almeida;PF;Belo Horizonte;MG;2023-05-05
+1164;Isabela Rodrigues Moura;PF;São Paulo;SP;2022-11-16
+1165;Ricardo Santos Moura;PF;São Paulo;SP;2024-07-20
+1166;Alexandre Pereira Rodrigues;PF;Belo Horizonte;MG;2022-02-14
+1167;Luciana Monteiro Costa;PF;Uberlândia;MG;2023-05-09
+1168;Gomes Assessoria;PJ;Uberlândia;MG;2025-03-31
+1169;Elaine Silva Almeida;PF;Belo Horizonte;MG;2023-01-03
+1170;André Lima Costa;PF;Betim;MG;2022-09-08
+1171;Rodrigo Almeida Azevedo;PF;Salvador;BA;2023-05-13
+1172;Moura Engenharia;PJ;São Paulo;SP;2023-09-07
+1173;Sérgio Rodrigues Nascimento;PF;São Paulo;SP;2024-03-24
+1174;Marcelo Cardoso Vieira;PF;São Paulo;SP;2025-02-19
+1175;Moreira Assessoria;PJ;Campinas;SP;2025-02-28
+1176;Paulo Coelho Vieira;PF;Rio de Janeiro;RJ;2021-09-15
+1177;Juliana Vieira Dias;PF;Rio de Janeiro;RJ;2021-11-18
+1178;Rafael Rocha Fonseca;PF;Belo Horizonte;MG;2022-01-20
+1179;Carolina Lima Nunes;PF;Campinas;SP;2022-12-14
+1180;Lucas Moreira Freitas;PF;Juiz de Fora;MG;2024-07-24
+1181;Henrique Almeida Martins;PF;São Paulo;SP;2025-08-10
+1182;Araújo Escola EPP;PJ;São Paulo;SP;2025-04-06
+1183;Sérgio Teixeira Santos;PF;Juiz de Fora;MG;2022-05-16
+1184;Silva Studio EPP;PJ;Salvador;BA;2022-09-23
+1185;João Batista Santos;PF;Rio de Janeiro;RJ;2024-04-05
+1186;Dias Mercado Ltda;PJ;São Paulo;SP;2025-01-16
+1187;Rodrigues Clínica;PJ;Campinas;SP;2024-05-28
+1188;Henrique Dias Campos;PF;Contagem;MG;2023-06-17
+1189;Vinícius Moreira Oliveira;PF;Rio de Janeiro;RJ;2023-08-30
+1190;Isabela Pereira Rodrigues;PF;Uberlândia;MG;2025-09-22
+1191;João Pinto Rodrigues;PF;Juiz de Fora;MG;2025-08-03
+1192;Diego Freitas Teixeira;PF;Belo Horizonte;MG;2025-05-23
+1193;Lucas Silva Almeida;PF;Campinas;SP;2024-07-19
+1194;Batista Representações Lima;PJ;Brasília;DF;2025-11-12
+1195;Ribeiro Logística Ltda;PJ;São Paulo;SP;2023-02-28
+1196;Diego Rodrigues Vieira;PF;Campinas;SP;2024-05-30
+1197;Juliana Ribeiro Vieira;PF;São Paulo;SP;2022-06-14
+1198;Barbosa Farmácia EPP;PJ;Betim;MG;2024-04-17
+1199;Rodrigo Resende Souza;PF;Rio de Janeiro;RJ;2024-11-10
+1200;Renata Pereira Almeida;PF;Goiânia;GO;2022-03-27
+1201;Mariana Moura Costa;PF;Belo Horizonte;MG;2021-06-28
+1202;André Ribeiro Ferreira;PF;Campinas;SP;2025-08-23
+1203;Rodrigo Ribeiro Ribeiro;PF;São Paulo;SP;2024-10-25
+1204;Márcio Cardoso Mendes;PF;Vitória;ES;2023-10-04
+1205;Bruno Coelho Souza;PF;Belo Horizonte;MG;2023-12-24
+1206;João Mendes Teixeira;PF;São Paulo;SP;2024-08-16
+1207;Camila Ferreira Ferreira;PF;Uberlândia;MG;2024-07-22
+1208;Thiago Monteiro Cardoso;PF;São Paulo;SP;2023-05-05
+1209;Rafael Freitas Ferreira Monteiro;PF;Goiânia;GO;2024-03-29
+1210;Fernanda Fonseca Araújo;PF;Betim;MG;2022-07-14
+1211;Débora Fonseca Freitas;PF;Juiz de Fora;MG;2025-10-11
+1212;Letícia Monteiro Silva Ferreira;PF;São Paulo;SP;2025-09-04
+1213;Souza Clínica & Filhos;PJ;Contagem;MG;2022-06-08
+1214;Ferreira Imobiliária EPP;PJ;Belo Horizonte;MG;2025-06-03
+1215;Rocha Advocacia;PJ;Juiz de Fora;MG;2025-10-22
+1216;Juliana Freitas Mendes;PF;Juiz de Fora;MG;2024-01-19
+1217;Letícia Rodrigues Campos;PF;Contagem;MG;2024-07-24
+1218;André Machado Dias;PF;Contagem;MG;2023-06-07
+1219;Ricardo Araújo Costa;PF;Rio de Janeiro;RJ;2022-07-18
+1220;Paulo Moreira Freitas;PF;Betim;MG;2024-04-11
+1221;Nascimento Contabilidade;PJ;Belo Horizonte;MG;2025-02-22
+1222;Carvalho Agência & Filhos;PJ;Rio de Janeiro;RJ;2025-11-15
+1223;Aline Dias Batista;PF;Juiz de Fora;MG;2021-12-12
+1224;Lucas Oliveira Carvalho;PF;Belo Horizonte;MG;2022-03-18
+1225;Débora Costa Moura;PF;São Paulo;SP;2023-04-14
+1226;Otávio Barbosa Cardoso;PF;Uberlândia;MG;2023-08-09
+1227;João Ribeiro Santos;PF;Brasília;DF;2021-05-19
+1228;Luciana Teixeira Costa;PF;Campinas;SP;2022-12-02
+1229;Tatiane Vieira Moura;PF;Rio de Janeiro;RJ;2024-09-27
+1230;Márcio Costa Rodrigues;PF;Brasília;DF;2023-03-18
+1231;Alexandre Teixeira Lima;PF;São Paulo;SP;2024-07-09
+1232;Juliana Moreira Barbosa;PF;Belo Horizonte;MG;2024-06-22
+1233;Thiago Machado Campos;PF;Betim;MG;2024-01-16
+1234;Natália Costa Almeida;PF;Belo Horizonte;MG;2025-05-29
+1235;Eduardo Pinto Vieira;PF;São Paulo;SP;2024-12-07
+1236;Martins Restaurante ME;PJ;Betim;MG;2024-09-10
+1237;André Rocha Nunes;PF;Contagem;MG;2023-07-21
+1238;Gustavo Carvalho Carvalho;PF;Vitória;ES;2025-05-18
+1239;Cristina Costa Campos;PF;Brasília;DF;2024-07-24
+1240;Lima Logística Pinto;PJ;Rio de Janeiro;RJ;2024-09-06
+1241;Alexandre Ferreira Resende;PF;Brasília;DF;2024-07-27
+1242;Diego Teixeira Santos;PF;Uberlândia;MG;2022-12-17
+1243;Carolina Barbosa Dias;PF;São Paulo;SP;2022-11-17
+1244;Martins Farmácia EPP;PJ;Campinas;SP;2025-09-20
+1245;Rodrigo Batista Rodrigues;PF;Rio de Janeiro;RJ;2023-06-17
+1246;Machado Farmácia EPP;PJ;Salvador;BA;2025-10-06
+1247;Diego Coelho Nunes;PF;Juiz de Fora;MG;2022-10-23
+1248;João Monteiro Rodrigues;PF;Contagem;MG;2022-07-22
+1249;Débora Coelho Coelho;PF;Uberlândia;MG;2022-01-28
+1250;Walter Gomes Coelho;PF;Rio de Janeiro;RJ;2023-10-17
+1251;Sérgio Costa Azevedo;PF;Betim;MG;2022-06-11
+1252;Rodrigo Dias Freitas;PF;Goiânia;GO;2023-08-09
+1253;Bruno Rodrigues Moura;PF;Goiânia;GO;2024-05-29
+1254;Sérgio Coelho Cardoso;PF;Vitória;ES;2024-08-29
+1255;Gustavo Gomes Souza;PF;Brasília;DF;2025-05-25
+1256;Felipe Fonseca Silva;PF;Belo Horizonte;MG;2021-04-07
+1257;Camila Dias Coelho;PF;Belo Horizonte;MG;2024-07-27
+1258;Pinto Construtora EPP;PJ;São Paulo;SP;2025-06-07
+1259;Mendes Transportes ME;PJ;Contagem;MG;2021-05-16
+1260;Ricardo Ferreira Ribeiro;PF;São Paulo;SP;2023-03-23
+1261;Beatriz Dias Nascimento;PF;São Paulo;SP;2024-08-03
+1262;Ana Vieira Machado;PF;Belo Horizonte;MG;2025-01-03
+1263;Azevedo Advocacia ME;PJ;São Paulo;SP;2023-11-08
+1264;Carlos Rocha Santos;PF;Rio de Janeiro;RJ;2023-09-28
+1265;Tatiane Barbosa Mendes;PF;Uberlândia;MG;2022-12-05
+1266;Gomes Assessoria & Filhos;PJ;Belo Horizonte;MG;2021-05-06
+1267;Márcio Cardoso Oliveira;PF;São Paulo;SP;2024-11-22
+1268;Luciana Silva Pereira;PF;Campinas;SP;2021-05-20
+1269;Márcio Rocha Araújo;PF;Belo Horizonte;MG;2025-01-28
+1270;Luciana Coelho Machado;PF;Brasília;DF;2023-04-11
+1271;Patrícia Rodrigues Vieira;PF;Campinas;SP;2024-01-02
+1272;Marcelo Oliveira Barbosa;PF;Goiânia;GO;2022-05-24
+1273;Fábio Azevedo Pinto;PF;Belo Horizonte;MG;2024-03-18
+1274;Luciana Barbosa Dias;PF;São Paulo;SP;2025-05-09
+1275;Moura Assessoria;PJ;São Paulo;SP;2025-06-25
+1276;Elaine Rocha Araújo;PF;Uberlândia;MG;2025-01-31
+1277;Natália Freitas Monteiro;PF;Juiz de Fora;MG;2023-12-03
+1278;Walter Vieira Moura;PF;Contagem;MG;2024-01-18
+1279;Renata Pinto Ferreira;PF;Betim;MG;2025-10-28
+1280;Letícia Mendes Azevedo;PF;São Paulo;SP;2023-04-21
+1281;Vinícius Nascimento Machado;PF;Belo Horizonte;MG;2024-10-04
+1282;Fábio Nunes Vieira;PF;Belo Horizonte;MG;2022-10-11
+1283;Ana Coelho Ferreira;PF;Rio de Janeiro;RJ;2025-03-23
+1284;Camila Ribeiro Silva;PF;Belo Horizonte;MG;2023-08-15
+1285;Cristina Carvalho Martins;PF;Rio de Janeiro;RJ;2022-07-14
+1286;Leandro Resende Cardoso;PF;Belo Horizonte;MG;2025-05-15
+1287;Vinícius Coelho Pinto;PF;Belo Horizonte;MG;2024-12-26
+1288;Eduardo Dias Dias;PF;São Paulo;SP;2024-11-06
+1289;Diego Rodrigues Lima;PF;Belo Horizonte;MG;2023-09-20
+1290;Tatiane Rodrigues Coelho;PF;Rio de Janeiro;RJ;2022-09-06
+1291;Natália Moreira Coelho;PF;Uberlândia;MG;2025-06-18
+1292;Paulo Machado Batista;PF;São Paulo;SP;2025-07-03
+1293;Beatriz Pinto Nunes;PF;Belo Horizonte;MG;2023-06-28
+1294;Azevedo Academia;PJ;Juiz de Fora;MG;2023-08-16
+1295;Natália Rodrigues Campos;PF;São Paulo;SP;2022-09-10
+1296;Beatriz Batista Freitas;PF;São Paulo;SP;2024-11-07
+1297;Renata Dias Rocha;PF;São Paulo;SP;2025-02-20
+1298;Araújo Representações;PJ;Goiânia;GO;2024-02-16
+1299;Alexandre Freitas Mendes;PF;Rio de Janeiro;RJ;2022-06-28
+1300;Thiago Mendes Lima;PF;Vitória;ES;2024-07-12
+1301;Vinícius Cardoso Ribeiro;PF;Vitória;ES;2025-05-16
+1302;Bruno Batista Nascimento;PF;Belo Horizonte;MG;2024-03-23
+1303;Freitas Contabilidade;PJ;Belo Horizonte;MG;2023-06-05
+1304;Sérgio Cardoso Machado;PF;Belo Horizonte;MG;2025-06-10
+1305;Vieira Farmácia;PJ;Belo Horizonte;MG;2022-08-03
+1306;Vieira Assessoria ME;PJ;Campinas;SP;2024-06-19
+1307;Simone Vieira Vieira;PF;Betim;MG;2021-04-13
+1308;André Campos Barbosa;PF;Contagem;MG;2024-02-18
+1309;Moura Engenharia EPP;PJ;Belo Horizonte;MG;2024-09-28
+1310;Letícia Teixeira Pinto;PF;Betim;MG;2023-02-01
+1311;Resende Odontologia;PJ;Belo Horizonte;MG;2024-07-23
+1312;Bianca Ribeiro Rocha;PF;Contagem;MG;2025-04-07
+1313;Barbosa Studio EPP;PJ;Rio de Janeiro;RJ;2025-11-07
+1314;Ferreira Academia;PJ;Brasília;DF;2024-03-06
+1315;Vinícius Rocha Rodrigues;PF;Belo Horizonte;MG;2023-12-01
+1316;André Machado Barbosa;PF;São Paulo;SP;2021-02-22
+1317;Patrícia Rodrigues Freitas;PF;Uberlândia;MG;2023-03-14
+1318;Henrique Pinto Dias;PF;Rio de Janeiro;RJ;2025-04-10
+1319;Sérgio Nunes Monteiro;PF;Brasília;DF;2022-05-31
+1320;Walter Ribeiro Cardoso;PF;Belo Horizonte;MG;2021-08-18
+1321;Thiago Coelho Rodrigues;PF;Contagem;MG;2025-08-31
+1322;Vanessa Nascimento Silva;PF;Vitória;ES;2022-10-15
+1323;Thiago Nascimento Rodrigues;PF;Vitória;ES;2025-06-25
+1324;Ricardo Rocha Moura;PF;Belo Horizonte;MG;2023-10-20
+1325;Felipe Rocha Cardoso;PF;Betim;MG;2025-07-26
+1326;Renata Lima Teixeira;PF;Belo Horizonte;MG;2023-06-06
+1327;Gustavo Campos Mendes;PF;Belo Horizonte;MG;2024-10-31
+1328;Mendes Consultoria;PJ;Contagem;MG;2022-10-30
+1329;Paulo Fonseca Teixeira;PF;Belo Horizonte;MG;2024-12-23
+1330;Ana Martins Gomes;PF;Salvador;BA;2025-01-13
+1331;Ana Freitas Moreira;PF;Uberlândia;MG;2023-03-24
+1332;Nascimento Academia & Filhos;PJ;Betim;MG;2024-07-20
+1333;Henrique Souza Coelho;PF;São Paulo;SP;2025-04-03
+1334;Natália Batista Batista;PF;Belo Horizonte;MG;2025-03-21
+1335;Costa Escola;PJ;Salvador;BA;2024-10-06
+1336;Freitas Odontologia ME;PJ;Goiânia;GO;2023-09-08
+1337;Camila Rocha Pinto;PF;Salvador;BA;2024-02-18
+1338;Elaine Mendes Santos;PF;Brasília;DF;2024-01-24
+1339;Cardoso Clínica;PJ;Vitória;ES;2023-12-09
+1340;Fernanda Vieira Martins;PF;Rio de Janeiro;RJ;2025-08-09
+1341;Marcelo Fonseca Machado;PF;Contagem;MG;2024-11-07
+1342;Alexandre Cardoso Vieira;PF;Juiz de Fora;MG;2023-03-16
+1343;Rodrigo Dias Oliveira;PF;Contagem;MG;2022-05-17
+1344;Ferreira Farmácia EPP;PJ;São Paulo;SP;2023-05-25
+1345;Henrique Oliveira Freitas;PF;São Paulo;SP;2023-11-01
+1346;Paulo Almeida Silva;PF;Rio de Janeiro;RJ;2025-04-27
+1347;Renata Rocha Moreira;PF;Belo Horizonte;MG;2022-12-08
+1348;Ana Moreira Pinto;PF;Belo Horizonte;MG;2022-04-23
+1349;Souza Consultoria;PJ;Brasília;DF;2023-09-19
+1350;Aline Araújo Nunes;PF;Contagem;MG;2025-09-16
+1351;Elaine Carvalho Araújo;PF;Vitória;ES;2024-01-29
+1352;Coelho Mercado Ltda;PJ;Belo Horizonte;MG;2024-01-13
+1353;Juliana Moreira Santos;PF;São Paulo;SP;2021-02-27
+1354;Otávio Gomes Carvalho;PF;Uberlândia;MG;2024-10-02
+1355;Luciana Ferreira Moreira;PF;Juiz de Fora;MG;2024-09-10
+1356;Thiago Araújo Rodrigues;PF;São Paulo;SP;2025-09-25
+1357;Nascimento Escola Rodrigues;PJ;Belo Horizonte;MG;2024-11-24
+1358;Vanessa Rocha Machado;PF;Contagem;MG;2022-03-24
+1359;Beatriz Pereira Barbosa;PF;Belo Horizonte;MG;2022-04-06
+1360;Thiago Silva Rocha;PF;Vitória;ES;2025-07-28
+1361;Priscila Oliveira Resende;PF;São Paulo;SP;2025-10-20
+1362;Mariana Barbosa Oliveira;PF;Salvador;BA;2025-05-14
+1363;Ana Campos Rocha;PF;Rio de Janeiro;RJ;2024-07-17
+1364;Rodrigo Mendes Azevedo;PF;Campinas;SP;2025-08-27
+1365;Débora Gomes Campos;PF;Goiânia;GO;2024-03-18
+1366;Fernanda Moreira Machado;PF;Contagem;MG;2025-06-22
+1367;Henrique Freitas Ribeiro;PF;Campinas;SP;2023-02-19
+1368;Sônia Fonseca Rocha;PF;Vitória;ES;2021-05-19
+1369;Moreira Advocacia EPP;PJ;Belo Horizonte;MG;2022-05-30
+1370;Márcio Costa Machado;PF;Belo Horizonte;MG;2021-10-05
+1371;Isabela Santos Rodrigues;PF;São Paulo;SP;2025-02-19
+1372;Monteiro Agência Ltda;PJ;São Paulo;SP;2024-08-16
+1373;Azevedo Escola & Filhos;PJ;Betim;MG;2023-10-04
+1374;Aline Barbosa Monteiro;PF;Brasília;DF;2022-12-20
+1375;Leandro Lima Souza;PF;Brasília;DF;2022-09-19
+1376;Renata Souza Batista;PF;Brasília;DF;2024-10-11
+1377;Ana Costa Nascimento;PF;Contagem;MG;2022-11-15
+1378;Paulo Mendes Machado;PF;Belo Horizonte;MG;2022-12-20
+1379;Otávio Barbosa Araújo;PF;São Paulo;SP;2021-03-27
+1380;Gustavo Santos Lima;PF;Vitória;ES;2024-02-03
+1381;Ricardo Dias Ferreira;PF;Salvador;BA;2023-01-21
+1382;Débora Fonseca Nunes;PF;Contagem;MG;2024-10-22
+1383;Elaine Coelho Costa;PF;Juiz de Fora;MG;2023-12-12
+1384;João Silva Rodrigues;PF;São Paulo;SP;2024-03-18
+1385;Barbosa Auto Peças;PJ;São Paulo;SP;2024-01-27
+1386;Renata Gomes Pinto;PF;São Paulo;SP;2023-11-08
+1387;Almeida Odontologia & Filhos;PJ;Uberlândia;MG;2022-01-18
+1388;Ana Martins Pinto;PF;São Paulo;SP;2024-12-20
+1389;Tatiane Pereira Ferreira;PF;Goiânia;GO;2024-12-25
+1390;Souza Contabilidade Ltda;PJ;Brasília;DF;2021-05-03
+1391;Walter Moura Ribeiro Teixeira;PF;Betim;MG;2024-03-16
+1392;Aline Costa Ferreira;PF;São Paulo;SP;2022-11-03
+1393;Pereira Clínica Ltda;PJ;Salvador;BA;2024-01-26
+1394;Gomes Advocacia;PJ;São Paulo;SP;2024-07-11
+1395;Carvalho Advocacia;PJ;Belo Horizonte;MG;2025-10-30
+1396;Mendes Distribuidora;PJ;Belo Horizonte;MG;2023-04-19
+1397;Ferreira Studio;PJ;Uberlândia;MG;2023-04-09
+1398;Gustavo Rodrigues Silva;PF;Belo Horizonte;MG;2024-11-05
+1399;Felipe Rodrigues Santos;PF;Juiz de Fora;MG;2025-11-09
+1400;Bianca Carvalho Ferreira;PF;Belo Horizonte;MG;2025-10-10
+1401;Luciana Almeida Moreira;PF;São Paulo;SP;2022-07-15
+1402;Otávio Cardoso Ferreira;PF;São Paulo;SP;2024-07-12
+1403;Resende Distribuidora EPP;PJ;Rio de Janeiro;RJ;2023-08-09
+1404;Bruno Silva Coelho;PF;Contagem;MG;2025-03-31
+1405;Fábio Araújo Freitas;PF;Contagem;MG;2023-12-15
+1406;Felipe Moreira Teixeira;PF;São Paulo;SP;2024-03-11
+1407;Silva Contabilidade;PJ;Salvador;BA;2022-07-28
+1408;Márcio Campos Rodrigues;PF;Salvador;BA;2021-01-08
+1409;Henrique Cardoso Carvalho;PF;Vitória;ES;2024-10-01
+1410;Felipe Machado Vieira;PF;São Paulo;SP;2021-01-23
+1411;Sérgio Martins Coelho;PF;Contagem;MG;2023-10-07
+1412;Lima Papelaria;PJ;Belo Horizonte;MG;2022-08-14
+1413;Campos Consultoria Ltda;PJ;Rio de Janeiro;RJ;2024-12-17
+1414;Aline Batista Barbosa;PF;Contagem;MG;2023-08-17
+1415;Luciana Oliveira Silva;PF;Campinas;SP;2022-04-06
+1416;Elaine Coelho Pereira;PF;São Paulo;SP;2024-02-27
+1417;Bianca Rodrigues Silva;PF;Brasília;DF;2021-08-08
+1418;Pinto Papelaria & Filhos;PJ;Rio de Janeiro;RJ;2024-10-18
+1419;Carlos Barbosa Campos;PF;Betim;MG;2022-10-14
+1420;Ana Souza Fonseca;PF;Goiânia;GO;2024-11-20
+1421;Silva Papelaria EPP;PJ;Belo Horizonte;MG;2025-11-05
+1422;Thiago Monteiro Carvalho;PF;Betim;MG;2023-11-16
+1423;Bianca Lima Machado;PF;Contagem;MG;2021-06-08
+1424;Beatriz Barbosa Resende;PF;Campinas;SP;2025-10-27
+1425;Luciana Ferreira Carvalho;PF;Juiz de Fora;MG;2022-03-31
+1426;Bruno Monteiro Araújo;PF;Betim;MG;2023-12-06
+1427;Sérgio Campos Silva;PF;Uberlândia;MG;2025-04-29
+1428;Tatiane Monteiro Oliveira;PF;São Paulo;SP;2021-01-14
+1429;Márcio Martins Pereira;PF;Betim;MG;2023-06-12
+1430;Moreira Logística EPP;PJ;Campinas;SP;2025-07-24
+1431;Ribeiro Clínica;PJ;Juiz de Fora;MG;2023-04-25
+1432;Walter Teixeira Ferreira;PF;Betim;MG;2025-07-03
+1433;Aline Batista Araújo;PF;São Paulo;SP;2025-09-15
+1434;Mendes Papelaria EPP;PJ;Goiânia;GO;2021-11-13
+1435;Beatriz Ribeiro Teixeira;PF;São Paulo;SP;2025-03-05
+1436;Leandro Pinto Rocha;PF;Rio de Janeiro;RJ;2025-10-20
+1437;Henrique Fonseca Dias;PF;São Paulo;SP;2023-11-04
+1438;Nascimento Farmácia EPP;PJ;Belo Horizonte;MG;2023-09-28
+1439;Renata Pereira Freitas;PF;São Paulo;SP;2024-02-22
+1440;Eduardo Campos Ribeiro;PF;Vitória;ES;2022-10-14
+1441;Tatiane Dias Martins;PF;Contagem;MG;2023-09-05
+1442;Pinto Advocacia ME;PJ;Juiz de Fora;MG;2025-09-20
+1443;Mariana Costa Ribeiro;PF;Brasília;DF;2021-09-20
+1444;Larissa Dias Campos;PF;Rio de Janeiro;RJ;2023-12-06
+1445;Carolina Ferreira Pinto;PF;São Paulo;SP;2024-12-13
+1446;Aline Campos Nunes;PF;Belo Horizonte;MG;2023-06-26
+1447;Bianca Freitas Machado;PF;São Paulo;SP;2021-01-23
+1448;Ana Rodrigues Moreira;PF;Vitória;ES;2021-04-27
+1449;André Vieira Mendes;PF;Vitória;ES;2022-07-03
+1450;Alexandre Lima Dias;PF;Belo Horizonte;MG;2024-04-10
